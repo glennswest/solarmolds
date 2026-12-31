@@ -1,5 +1,17 @@
 # Stackable solar molds for a 48 × 48 inch CNC
 
+## Rev D · Keyed seats and through-bolts
+
+Each of the four concrete crossmembers now has a bolt at each end. The wider center casting gives neighboring beams separate bolt passages and about 115 mm of overlap each. Two drilling templates locate removable cores during casting.
+
+[![Center joint with two individually bolted beam ends and recessed heads](rev-d/center-joint.png)](rev-d/guide.pdf)
+
+**[Download Rev D](solar-mold-rev-d.zip)** · [Four-page drawing set](rev-d/guide.pdf) · [Cut list and assembly](rev-d/README.md) · [3D assembly](rev-d/cast-layout.step)
+
+Run [A](rev-d/A-support-pair.dxf) six times, [B](rev-d/B-support-base.dxf) once and [C](rev-d/C-crossmember.dxf) once. The 13-layer center mold increases plywood use to four 4 × 8 ft sheets. Reuse five layers for both outer castings. The photos below illustrate earlier revisions.
+
+**Unloaded fit prototype.** The bolts connect the concrete pieces. Ground anchorage, structural capacity, reinforcement, module attachments and wind resistance remain unverified. No tornado rating is claimed.
+
 ## Rev C · Concrete crossmembers and matching 15° supports
 
 Two plywood molds make all seven pieces in the [dry-fit layout](rev-c/cast-layout.step). Cast three supports and four identical crossmembers. The two tabs inside each support frame form seats for the crossmembers. Both molds fit on two 4 × 8 ft sheets of plywood cut into four half sheets.
