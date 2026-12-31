@@ -1,0 +1,4452 @@
+[
+  {
+    "display_value": 18.25625,
+    "name": "stock",
+    "unit": "mm",
+    "value": 18.25625
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "name": "BackingOutline",
+    "projected": null,
+    "sketch": 1,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l1"
+      ],
+      "dimensions": [],
+      "points": [
+        "p1",
+        "p2"
+      ]
+    },
+    "curves": [
+      "l1"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l2"
+      ],
+      "dimensions": [],
+      "points": [
+        "p3",
+        "p4"
+      ]
+    },
+    "curves": [
+      "l2"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l3"
+      ],
+      "dimensions": [],
+      "points": [
+        "p5",
+        "p6"
+      ]
+    },
+    "curves": [
+      "l3"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l4"
+      ],
+      "dimensions": [],
+      "points": [
+        "p7",
+        "p8"
+      ]
+    },
+    "curves": [
+      "l4"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l5"
+      ],
+      "dimensions": [],
+      "points": [
+        "p9",
+        "p10"
+      ]
+    },
+    "curves": [
+      "l5"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k1"
+    ],
+    "created": {
+      "constraints": [
+        "k1"
+      ],
+      "curves": [
+        "a1"
+      ],
+      "dimensions": [],
+      "points": [
+        "p11",
+        "p12",
+        "p13",
+        "a1.center"
+      ]
+    },
+    "curves": [
+      "a1"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l6"
+      ],
+      "dimensions": [],
+      "points": [
+        "p14",
+        "p15"
+      ]
+    },
+    "curves": [
+      "l6"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k2"
+    ],
+    "created": {
+      "constraints": [
+        "k2"
+      ],
+      "curves": [
+        "a2"
+      ],
+      "dimensions": [],
+      "points": [
+        "p16",
+        "p17",
+        "p18",
+        "a2.center"
+      ]
+    },
+    "curves": [
+      "a2"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l7"
+      ],
+      "dimensions": [],
+      "points": [
+        "p19",
+        "p20"
+      ]
+    },
+    "curves": [
+      "l7"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l8"
+      ],
+      "dimensions": [],
+      "points": [
+        "p21",
+        "p22"
+      ]
+    },
+    "curves": [
+      "l8"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l9"
+      ],
+      "dimensions": [],
+      "points": [
+        "p23",
+        "p24"
+      ]
+    },
+    "curves": [
+      "l9"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l10"
+      ],
+      "dimensions": [],
+      "points": [
+        "p25",
+        "p26"
+      ]
+    },
+    "curves": [
+      "l10"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "dof": 0,
+    "failing": [],
+    "planar_dof": 0,
+    "profiles": 1,
+    "status": "solved",
+    "wires_solve": null
+  },
+  {
+    "profiles": 1,
+    "sketch": 1
+  },
+  {
+    "bodies": [
+      "Backing"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Backing"
+    ],
+    "feature": 2,
+    "ms": 6.255083,
+    "name": "Backing",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "name": "Frame1Outline",
+    "projected": null,
+    "sketch": 3,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l1"
+      ],
+      "dimensions": [],
+      "points": [
+        "p1",
+        "p2"
+      ]
+    },
+    "curves": [
+      "l1"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l2"
+      ],
+      "dimensions": [],
+      "points": [
+        "p3",
+        "p4"
+      ]
+    },
+    "curves": [
+      "l2"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l3"
+      ],
+      "dimensions": [],
+      "points": [
+        "p5",
+        "p6"
+      ]
+    },
+    "curves": [
+      "l3"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l4"
+      ],
+      "dimensions": [],
+      "points": [
+        "p7",
+        "p8"
+      ]
+    },
+    "curves": [
+      "l4"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l5"
+      ],
+      "dimensions": [],
+      "points": [
+        "p9",
+        "p10"
+      ]
+    },
+    "curves": [
+      "l5"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k1"
+    ],
+    "created": {
+      "constraints": [
+        "k1"
+      ],
+      "curves": [
+        "a1"
+      ],
+      "dimensions": [],
+      "points": [
+        "p11",
+        "p12",
+        "p13",
+        "a1.center"
+      ]
+    },
+    "curves": [
+      "a1"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l6"
+      ],
+      "dimensions": [],
+      "points": [
+        "p14",
+        "p15"
+      ]
+    },
+    "curves": [
+      "l6"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k2"
+    ],
+    "created": {
+      "constraints": [
+        "k2"
+      ],
+      "curves": [
+        "a2"
+      ],
+      "dimensions": [],
+      "points": [
+        "p16",
+        "p17",
+        "p18",
+        "a2.center"
+      ]
+    },
+    "curves": [
+      "a2"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l7"
+      ],
+      "dimensions": [],
+      "points": [
+        "p19",
+        "p20"
+      ]
+    },
+    "curves": [
+      "l7"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l8"
+      ],
+      "dimensions": [],
+      "points": [
+        "p21",
+        "p22"
+      ]
+    },
+    "curves": [
+      "l8"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l9"
+      ],
+      "dimensions": [],
+      "points": [
+        "p23",
+        "p24"
+      ]
+    },
+    "curves": [
+      "l9"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l10"
+      ],
+      "dimensions": [],
+      "points": [
+        "p25",
+        "p26"
+      ]
+    },
+    "curves": [
+      "l10"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k3"
+    ],
+    "created": {
+      "constraints": [
+        "k3"
+      ],
+      "curves": [
+        "a3"
+      ],
+      "dimensions": [],
+      "points": [
+        "p27",
+        "p28",
+        "p29",
+        "a3.center"
+      ]
+    },
+    "curves": [
+      "a3"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l11"
+      ],
+      "dimensions": [],
+      "points": [
+        "p30",
+        "p31"
+      ]
+    },
+    "curves": [
+      "l11"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k4"
+    ],
+    "created": {
+      "constraints": [
+        "k4"
+      ],
+      "curves": [
+        "a4"
+      ],
+      "dimensions": [],
+      "points": [
+        "p32",
+        "p33",
+        "p34",
+        "a4.center"
+      ]
+    },
+    "curves": [
+      "a4"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l12"
+      ],
+      "dimensions": [],
+      "points": [
+        "p35",
+        "p36"
+      ]
+    },
+    "curves": [
+      "l12"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k5"
+    ],
+    "created": {
+      "constraints": [
+        "k5"
+      ],
+      "curves": [
+        "a5"
+      ],
+      "dimensions": [],
+      "points": [
+        "p37",
+        "p38",
+        "p39",
+        "a5.center"
+      ]
+    },
+    "curves": [
+      "a5"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l13"
+      ],
+      "dimensions": [],
+      "points": [
+        "p40",
+        "p41"
+      ]
+    },
+    "curves": [
+      "l13"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k6"
+    ],
+    "created": {
+      "constraints": [
+        "k6"
+      ],
+      "curves": [
+        "a6"
+      ],
+      "dimensions": [],
+      "points": [
+        "p42",
+        "p43",
+        "p44"
+      ]
+    },
+    "curves": [
+      "a6"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l14"
+      ],
+      "dimensions": [],
+      "points": [
+        "p45",
+        "p46"
+      ]
+    },
+    "curves": [
+      "l14"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k7"
+    ],
+    "created": {
+      "constraints": [
+        "k7"
+      ],
+      "curves": [
+        "a7"
+      ],
+      "dimensions": [],
+      "points": [
+        "p47",
+        "p48",
+        "p49"
+      ]
+    },
+    "curves": [
+      "a7"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l15"
+      ],
+      "dimensions": [],
+      "points": [
+        "p50",
+        "p51"
+      ]
+    },
+    "curves": [
+      "l15"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k8"
+    ],
+    "created": {
+      "constraints": [
+        "k8"
+      ],
+      "curves": [
+        "a8"
+      ],
+      "dimensions": [],
+      "points": [
+        "p52",
+        "p53",
+        "p54",
+        "a8.center"
+      ]
+    },
+    "curves": [
+      "a8"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l16"
+      ],
+      "dimensions": [],
+      "points": [
+        "p55",
+        "p56"
+      ]
+    },
+    "curves": [
+      "l16"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k9"
+    ],
+    "created": {
+      "constraints": [
+        "k9"
+      ],
+      "curves": [
+        "a9"
+      ],
+      "dimensions": [],
+      "points": [
+        "p57",
+        "p58",
+        "p59",
+        "a9.center"
+      ]
+    },
+    "curves": [
+      "a9"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l17"
+      ],
+      "dimensions": [],
+      "points": [
+        "p60",
+        "p61"
+      ]
+    },
+    "curves": [
+      "l17"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k10"
+    ],
+    "created": {
+      "constraints": [
+        "k10"
+      ],
+      "curves": [
+        "a10"
+      ],
+      "dimensions": [],
+      "points": [
+        "p62",
+        "p63",
+        "p64",
+        "a10.center"
+      ]
+    },
+    "curves": [
+      "a10"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l18"
+      ],
+      "dimensions": [],
+      "points": [
+        "p65",
+        "p66"
+      ]
+    },
+    "curves": [
+      "l18"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "dof": 0,
+    "failing": [],
+    "planar_dof": 0,
+    "profiles": 2,
+    "status": "solved",
+    "wires_solve": null
+  },
+  {
+    "profiles": 2,
+    "sketch": 3
+  },
+  {
+    "bodies": [
+      "Backing",
+      "Frame1"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Frame1"
+    ],
+    "feature": 4,
+    "ms": 8.09825,
+    "name": "Frame1",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "name": "Frame2Outline",
+    "projected": null,
+    "sketch": 5,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l1"
+      ],
+      "dimensions": [],
+      "points": [
+        "p1",
+        "p2"
+      ]
+    },
+    "curves": [
+      "l1"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l2"
+      ],
+      "dimensions": [],
+      "points": [
+        "p3",
+        "p4"
+      ]
+    },
+    "curves": [
+      "l2"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l3"
+      ],
+      "dimensions": [],
+      "points": [
+        "p5",
+        "p6"
+      ]
+    },
+    "curves": [
+      "l3"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l4"
+      ],
+      "dimensions": [],
+      "points": [
+        "p7",
+        "p8"
+      ]
+    },
+    "curves": [
+      "l4"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l5"
+      ],
+      "dimensions": [],
+      "points": [
+        "p9",
+        "p10"
+      ]
+    },
+    "curves": [
+      "l5"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k1"
+    ],
+    "created": {
+      "constraints": [
+        "k1"
+      ],
+      "curves": [
+        "a1"
+      ],
+      "dimensions": [],
+      "points": [
+        "p11",
+        "p12",
+        "p13",
+        "a1.center"
+      ]
+    },
+    "curves": [
+      "a1"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l6"
+      ],
+      "dimensions": [],
+      "points": [
+        "p14",
+        "p15"
+      ]
+    },
+    "curves": [
+      "l6"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k2"
+    ],
+    "created": {
+      "constraints": [
+        "k2"
+      ],
+      "curves": [
+        "a2"
+      ],
+      "dimensions": [],
+      "points": [
+        "p16",
+        "p17",
+        "p18",
+        "a2.center"
+      ]
+    },
+    "curves": [
+      "a2"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l7"
+      ],
+      "dimensions": [],
+      "points": [
+        "p19",
+        "p20"
+      ]
+    },
+    "curves": [
+      "l7"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l8"
+      ],
+      "dimensions": [],
+      "points": [
+        "p21",
+        "p22"
+      ]
+    },
+    "curves": [
+      "l8"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l9"
+      ],
+      "dimensions": [],
+      "points": [
+        "p23",
+        "p24"
+      ]
+    },
+    "curves": [
+      "l9"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l10"
+      ],
+      "dimensions": [],
+      "points": [
+        "p25",
+        "p26"
+      ]
+    },
+    "curves": [
+      "l10"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k3"
+    ],
+    "created": {
+      "constraints": [
+        "k3"
+      ],
+      "curves": [
+        "a3"
+      ],
+      "dimensions": [],
+      "points": [
+        "p27",
+        "p28",
+        "p29",
+        "a3.center"
+      ]
+    },
+    "curves": [
+      "a3"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l11"
+      ],
+      "dimensions": [],
+      "points": [
+        "p30",
+        "p31"
+      ]
+    },
+    "curves": [
+      "l11"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k4"
+    ],
+    "created": {
+      "constraints": [
+        "k4"
+      ],
+      "curves": [
+        "a4"
+      ],
+      "dimensions": [],
+      "points": [
+        "p32",
+        "p33",
+        "p34",
+        "a4.center"
+      ]
+    },
+    "curves": [
+      "a4"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l12"
+      ],
+      "dimensions": [],
+      "points": [
+        "p35",
+        "p36"
+      ]
+    },
+    "curves": [
+      "l12"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k5"
+    ],
+    "created": {
+      "constraints": [
+        "k5"
+      ],
+      "curves": [
+        "a5"
+      ],
+      "dimensions": [],
+      "points": [
+        "p37",
+        "p38",
+        "p39",
+        "a5.center"
+      ]
+    },
+    "curves": [
+      "a5"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l13"
+      ],
+      "dimensions": [],
+      "points": [
+        "p40",
+        "p41"
+      ]
+    },
+    "curves": [
+      "l13"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k6"
+    ],
+    "created": {
+      "constraints": [
+        "k6"
+      ],
+      "curves": [
+        "a6"
+      ],
+      "dimensions": [],
+      "points": [
+        "p42",
+        "p43",
+        "p44"
+      ]
+    },
+    "curves": [
+      "a6"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l14"
+      ],
+      "dimensions": [],
+      "points": [
+        "p45",
+        "p46"
+      ]
+    },
+    "curves": [
+      "l14"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k7"
+    ],
+    "created": {
+      "constraints": [
+        "k7"
+      ],
+      "curves": [
+        "a7"
+      ],
+      "dimensions": [],
+      "points": [
+        "p47",
+        "p48",
+        "p49"
+      ]
+    },
+    "curves": [
+      "a7"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l15"
+      ],
+      "dimensions": [],
+      "points": [
+        "p50",
+        "p51"
+      ]
+    },
+    "curves": [
+      "l15"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k8"
+    ],
+    "created": {
+      "constraints": [
+        "k8"
+      ],
+      "curves": [
+        "a8"
+      ],
+      "dimensions": [],
+      "points": [
+        "p52",
+        "p53",
+        "p54",
+        "a8.center"
+      ]
+    },
+    "curves": [
+      "a8"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l16"
+      ],
+      "dimensions": [],
+      "points": [
+        "p55",
+        "p56"
+      ]
+    },
+    "curves": [
+      "l16"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k9"
+    ],
+    "created": {
+      "constraints": [
+        "k9"
+      ],
+      "curves": [
+        "a9"
+      ],
+      "dimensions": [],
+      "points": [
+        "p57",
+        "p58",
+        "p59",
+        "a9.center"
+      ]
+    },
+    "curves": [
+      "a9"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l17"
+      ],
+      "dimensions": [],
+      "points": [
+        "p60",
+        "p61"
+      ]
+    },
+    "curves": [
+      "l17"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k10"
+    ],
+    "created": {
+      "constraints": [
+        "k10"
+      ],
+      "curves": [
+        "a10"
+      ],
+      "dimensions": [],
+      "points": [
+        "p62",
+        "p63",
+        "p64",
+        "a10.center"
+      ]
+    },
+    "curves": [
+      "a10"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l18"
+      ],
+      "dimensions": [],
+      "points": [
+        "p65",
+        "p66"
+      ]
+    },
+    "curves": [
+      "l18"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "dof": 0,
+    "failing": [],
+    "planar_dof": 0,
+    "profiles": 2,
+    "status": "solved",
+    "wires_solve": null
+  },
+  {
+    "profiles": 2,
+    "sketch": 5
+  },
+  {
+    "bodies": [
+      "Backing",
+      "Frame1",
+      "Frame2"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Frame2"
+    ],
+    "feature": 6,
+    "ms": 7.067958,
+    "name": "Frame2",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "name": "Frame3Outline",
+    "projected": null,
+    "sketch": 7,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l1"
+      ],
+      "dimensions": [],
+      "points": [
+        "p1",
+        "p2"
+      ]
+    },
+    "curves": [
+      "l1"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l2"
+      ],
+      "dimensions": [],
+      "points": [
+        "p3",
+        "p4"
+      ]
+    },
+    "curves": [
+      "l2"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l3"
+      ],
+      "dimensions": [],
+      "points": [
+        "p5",
+        "p6"
+      ]
+    },
+    "curves": [
+      "l3"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l4"
+      ],
+      "dimensions": [],
+      "points": [
+        "p7",
+        "p8"
+      ]
+    },
+    "curves": [
+      "l4"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l5"
+      ],
+      "dimensions": [],
+      "points": [
+        "p9",
+        "p10"
+      ]
+    },
+    "curves": [
+      "l5"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k1"
+    ],
+    "created": {
+      "constraints": [
+        "k1"
+      ],
+      "curves": [
+        "a1"
+      ],
+      "dimensions": [],
+      "points": [
+        "p11",
+        "p12",
+        "p13",
+        "a1.center"
+      ]
+    },
+    "curves": [
+      "a1"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l6"
+      ],
+      "dimensions": [],
+      "points": [
+        "p14",
+        "p15"
+      ]
+    },
+    "curves": [
+      "l6"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k2"
+    ],
+    "created": {
+      "constraints": [
+        "k2"
+      ],
+      "curves": [
+        "a2"
+      ],
+      "dimensions": [],
+      "points": [
+        "p16",
+        "p17",
+        "p18",
+        "a2.center"
+      ]
+    },
+    "curves": [
+      "a2"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l7"
+      ],
+      "dimensions": [],
+      "points": [
+        "p19",
+        "p20"
+      ]
+    },
+    "curves": [
+      "l7"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l8"
+      ],
+      "dimensions": [],
+      "points": [
+        "p21",
+        "p22"
+      ]
+    },
+    "curves": [
+      "l8"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l9"
+      ],
+      "dimensions": [],
+      "points": [
+        "p23",
+        "p24"
+      ]
+    },
+    "curves": [
+      "l9"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l10"
+      ],
+      "dimensions": [],
+      "points": [
+        "p25",
+        "p26"
+      ]
+    },
+    "curves": [
+      "l10"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k3"
+    ],
+    "created": {
+      "constraints": [
+        "k3"
+      ],
+      "curves": [
+        "a3"
+      ],
+      "dimensions": [],
+      "points": [
+        "p27",
+        "p28",
+        "p29",
+        "a3.center"
+      ]
+    },
+    "curves": [
+      "a3"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l11"
+      ],
+      "dimensions": [],
+      "points": [
+        "p30",
+        "p31"
+      ]
+    },
+    "curves": [
+      "l11"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k4"
+    ],
+    "created": {
+      "constraints": [
+        "k4"
+      ],
+      "curves": [
+        "a4"
+      ],
+      "dimensions": [],
+      "points": [
+        "p32",
+        "p33",
+        "p34",
+        "a4.center"
+      ]
+    },
+    "curves": [
+      "a4"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l12"
+      ],
+      "dimensions": [],
+      "points": [
+        "p35",
+        "p36"
+      ]
+    },
+    "curves": [
+      "l12"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k5"
+    ],
+    "created": {
+      "constraints": [
+        "k5"
+      ],
+      "curves": [
+        "a5"
+      ],
+      "dimensions": [],
+      "points": [
+        "p37",
+        "p38",
+        "p39",
+        "a5.center"
+      ]
+    },
+    "curves": [
+      "a5"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l13"
+      ],
+      "dimensions": [],
+      "points": [
+        "p40",
+        "p41"
+      ]
+    },
+    "curves": [
+      "l13"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k6"
+    ],
+    "created": {
+      "constraints": [
+        "k6"
+      ],
+      "curves": [
+        "a6"
+      ],
+      "dimensions": [],
+      "points": [
+        "p42",
+        "p43",
+        "p44"
+      ]
+    },
+    "curves": [
+      "a6"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l14"
+      ],
+      "dimensions": [],
+      "points": [
+        "p45",
+        "p46"
+      ]
+    },
+    "curves": [
+      "l14"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k7"
+    ],
+    "created": {
+      "constraints": [
+        "k7"
+      ],
+      "curves": [
+        "a7"
+      ],
+      "dimensions": [],
+      "points": [
+        "p47",
+        "p48",
+        "p49"
+      ]
+    },
+    "curves": [
+      "a7"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l15"
+      ],
+      "dimensions": [],
+      "points": [
+        "p50",
+        "p51"
+      ]
+    },
+    "curves": [
+      "l15"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k8"
+    ],
+    "created": {
+      "constraints": [
+        "k8"
+      ],
+      "curves": [
+        "a8"
+      ],
+      "dimensions": [],
+      "points": [
+        "p52",
+        "p53",
+        "p54",
+        "a8.center"
+      ]
+    },
+    "curves": [
+      "a8"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l16"
+      ],
+      "dimensions": [],
+      "points": [
+        "p55",
+        "p56"
+      ]
+    },
+    "curves": [
+      "l16"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k9"
+    ],
+    "created": {
+      "constraints": [
+        "k9"
+      ],
+      "curves": [
+        "a9"
+      ],
+      "dimensions": [],
+      "points": [
+        "p57",
+        "p58",
+        "p59",
+        "a9.center"
+      ]
+    },
+    "curves": [
+      "a9"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l17"
+      ],
+      "dimensions": [],
+      "points": [
+        "p60",
+        "p61"
+      ]
+    },
+    "curves": [
+      "l17"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k10"
+    ],
+    "created": {
+      "constraints": [
+        "k10"
+      ],
+      "curves": [
+        "a10"
+      ],
+      "dimensions": [],
+      "points": [
+        "p62",
+        "p63",
+        "p64",
+        "a10.center"
+      ]
+    },
+    "curves": [
+      "a10"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l18"
+      ],
+      "dimensions": [],
+      "points": [
+        "p65",
+        "p66"
+      ]
+    },
+    "curves": [
+      "l18"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "dof": 0,
+    "failing": [],
+    "planar_dof": 0,
+    "profiles": 2,
+    "status": "solved",
+    "wires_solve": null
+  },
+  {
+    "profiles": 2,
+    "sketch": 7
+  },
+  {
+    "bodies": [
+      "Backing",
+      "Frame1",
+      "Frame2",
+      "Frame3"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Frame3"
+    ],
+    "feature": 8,
+    "ms": 6.57025,
+    "name": "Frame3",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "name": "Frame4Outline",
+    "projected": null,
+    "sketch": 9,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l1"
+      ],
+      "dimensions": [],
+      "points": [
+        "p1",
+        "p2"
+      ]
+    },
+    "curves": [
+      "l1"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l2"
+      ],
+      "dimensions": [],
+      "points": [
+        "p3",
+        "p4"
+      ]
+    },
+    "curves": [
+      "l2"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l3"
+      ],
+      "dimensions": [],
+      "points": [
+        "p5",
+        "p6"
+      ]
+    },
+    "curves": [
+      "l3"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l4"
+      ],
+      "dimensions": [],
+      "points": [
+        "p7",
+        "p8"
+      ]
+    },
+    "curves": [
+      "l4"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l5"
+      ],
+      "dimensions": [],
+      "points": [
+        "p9",
+        "p10"
+      ]
+    },
+    "curves": [
+      "l5"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k1"
+    ],
+    "created": {
+      "constraints": [
+        "k1"
+      ],
+      "curves": [
+        "a1"
+      ],
+      "dimensions": [],
+      "points": [
+        "p11",
+        "p12",
+        "p13",
+        "a1.center"
+      ]
+    },
+    "curves": [
+      "a1"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l6"
+      ],
+      "dimensions": [],
+      "points": [
+        "p14",
+        "p15"
+      ]
+    },
+    "curves": [
+      "l6"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k2"
+    ],
+    "created": {
+      "constraints": [
+        "k2"
+      ],
+      "curves": [
+        "a2"
+      ],
+      "dimensions": [],
+      "points": [
+        "p16",
+        "p17",
+        "p18",
+        "a2.center"
+      ]
+    },
+    "curves": [
+      "a2"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l7"
+      ],
+      "dimensions": [],
+      "points": [
+        "p19",
+        "p20"
+      ]
+    },
+    "curves": [
+      "l7"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l8"
+      ],
+      "dimensions": [],
+      "points": [
+        "p21",
+        "p22"
+      ]
+    },
+    "curves": [
+      "l8"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l9"
+      ],
+      "dimensions": [],
+      "points": [
+        "p23",
+        "p24"
+      ]
+    },
+    "curves": [
+      "l9"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l10"
+      ],
+      "dimensions": [],
+      "points": [
+        "p25",
+        "p26"
+      ]
+    },
+    "curves": [
+      "l10"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k3"
+    ],
+    "created": {
+      "constraints": [
+        "k3"
+      ],
+      "curves": [
+        "a3"
+      ],
+      "dimensions": [],
+      "points": [
+        "p27",
+        "p28",
+        "p29",
+        "a3.center"
+      ]
+    },
+    "curves": [
+      "a3"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l11"
+      ],
+      "dimensions": [],
+      "points": [
+        "p30",
+        "p31"
+      ]
+    },
+    "curves": [
+      "l11"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k4"
+    ],
+    "created": {
+      "constraints": [
+        "k4"
+      ],
+      "curves": [
+        "a4"
+      ],
+      "dimensions": [],
+      "points": [
+        "p32",
+        "p33",
+        "p34",
+        "a4.center"
+      ]
+    },
+    "curves": [
+      "a4"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l12"
+      ],
+      "dimensions": [],
+      "points": [
+        "p35",
+        "p36"
+      ]
+    },
+    "curves": [
+      "l12"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k5"
+    ],
+    "created": {
+      "constraints": [
+        "k5"
+      ],
+      "curves": [
+        "a5"
+      ],
+      "dimensions": [],
+      "points": [
+        "p37",
+        "p38",
+        "p39",
+        "a5.center"
+      ]
+    },
+    "curves": [
+      "a5"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l13"
+      ],
+      "dimensions": [],
+      "points": [
+        "p40",
+        "p41"
+      ]
+    },
+    "curves": [
+      "l13"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k6"
+    ],
+    "created": {
+      "constraints": [
+        "k6"
+      ],
+      "curves": [
+        "a6"
+      ],
+      "dimensions": [],
+      "points": [
+        "p42",
+        "p43",
+        "p44"
+      ]
+    },
+    "curves": [
+      "a6"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l14"
+      ],
+      "dimensions": [],
+      "points": [
+        "p45",
+        "p46"
+      ]
+    },
+    "curves": [
+      "l14"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k7"
+    ],
+    "created": {
+      "constraints": [
+        "k7"
+      ],
+      "curves": [
+        "a7"
+      ],
+      "dimensions": [],
+      "points": [
+        "p47",
+        "p48",
+        "p49"
+      ]
+    },
+    "curves": [
+      "a7"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l15"
+      ],
+      "dimensions": [],
+      "points": [
+        "p50",
+        "p51"
+      ]
+    },
+    "curves": [
+      "l15"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k8"
+    ],
+    "created": {
+      "constraints": [
+        "k8"
+      ],
+      "curves": [
+        "a8"
+      ],
+      "dimensions": [],
+      "points": [
+        "p52",
+        "p53",
+        "p54",
+        "a8.center"
+      ]
+    },
+    "curves": [
+      "a8"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l16"
+      ],
+      "dimensions": [],
+      "points": [
+        "p55",
+        "p56"
+      ]
+    },
+    "curves": [
+      "l16"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k9"
+    ],
+    "created": {
+      "constraints": [
+        "k9"
+      ],
+      "curves": [
+        "a9"
+      ],
+      "dimensions": [],
+      "points": [
+        "p57",
+        "p58",
+        "p59",
+        "a9.center"
+      ]
+    },
+    "curves": [
+      "a9"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l17"
+      ],
+      "dimensions": [],
+      "points": [
+        "p60",
+        "p61"
+      ]
+    },
+    "curves": [
+      "l17"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k10"
+    ],
+    "created": {
+      "constraints": [
+        "k10"
+      ],
+      "curves": [
+        "a10"
+      ],
+      "dimensions": [],
+      "points": [
+        "p62",
+        "p63",
+        "p64",
+        "a10.center"
+      ]
+    },
+    "curves": [
+      "a10"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l18"
+      ],
+      "dimensions": [],
+      "points": [
+        "p65",
+        "p66"
+      ]
+    },
+    "curves": [
+      "l18"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "dof": 0,
+    "failing": [],
+    "planar_dof": 0,
+    "profiles": 2,
+    "status": "solved",
+    "wires_solve": null
+  },
+  {
+    "profiles": 2,
+    "sketch": 9
+  },
+  {
+    "bodies": [
+      "Backing",
+      "Frame1",
+      "Frame2",
+      "Frame3",
+      "Frame4"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Frame4"
+    ],
+    "feature": 10,
+    "ms": 6.343583,
+    "name": "Frame4",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "attachment": "fixed",
+    "created": {
+      "constraints": [],
+      "curves": [],
+      "dimensions": [],
+      "points": []
+    },
+    "name": "Frame5Outline",
+    "projected": null,
+    "sketch": 11,
+    "sketching_view": 1
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l1"
+      ],
+      "dimensions": [],
+      "points": [
+        "p1",
+        "p2"
+      ]
+    },
+    "curves": [
+      "l1"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l2"
+      ],
+      "dimensions": [],
+      "points": [
+        "p3",
+        "p4"
+      ]
+    },
+    "curves": [
+      "l2"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l3"
+      ],
+      "dimensions": [],
+      "points": [
+        "p5",
+        "p6"
+      ]
+    },
+    "curves": [
+      "l3"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l4"
+      ],
+      "dimensions": [],
+      "points": [
+        "p7",
+        "p8"
+      ]
+    },
+    "curves": [
+      "l4"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l5"
+      ],
+      "dimensions": [],
+      "points": [
+        "p9",
+        "p10"
+      ]
+    },
+    "curves": [
+      "l5"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k1"
+    ],
+    "created": {
+      "constraints": [
+        "k1"
+      ],
+      "curves": [
+        "a1"
+      ],
+      "dimensions": [],
+      "points": [
+        "p11",
+        "p12",
+        "p13",
+        "a1.center"
+      ]
+    },
+    "curves": [
+      "a1"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l6"
+      ],
+      "dimensions": [],
+      "points": [
+        "p14",
+        "p15"
+      ]
+    },
+    "curves": [
+      "l6"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k2"
+    ],
+    "created": {
+      "constraints": [
+        "k2"
+      ],
+      "curves": [
+        "a2"
+      ],
+      "dimensions": [],
+      "points": [
+        "p16",
+        "p17",
+        "p18",
+        "a2.center"
+      ]
+    },
+    "curves": [
+      "a2"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l7"
+      ],
+      "dimensions": [],
+      "points": [
+        "p19",
+        "p20"
+      ]
+    },
+    "curves": [
+      "l7"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l8"
+      ],
+      "dimensions": [],
+      "points": [
+        "p21",
+        "p22"
+      ]
+    },
+    "curves": [
+      "l8"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l9"
+      ],
+      "dimensions": [],
+      "points": [
+        "p23",
+        "p24"
+      ]
+    },
+    "curves": [
+      "l9"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l10"
+      ],
+      "dimensions": [],
+      "points": [
+        "p25",
+        "p26"
+      ]
+    },
+    "curves": [
+      "l10"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k3"
+    ],
+    "created": {
+      "constraints": [
+        "k3"
+      ],
+      "curves": [
+        "a3"
+      ],
+      "dimensions": [],
+      "points": [
+        "p27",
+        "p28",
+        "p29",
+        "a3.center"
+      ]
+    },
+    "curves": [
+      "a3"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l11"
+      ],
+      "dimensions": [],
+      "points": [
+        "p30",
+        "p31"
+      ]
+    },
+    "curves": [
+      "l11"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k4"
+    ],
+    "created": {
+      "constraints": [
+        "k4"
+      ],
+      "curves": [
+        "a4"
+      ],
+      "dimensions": [],
+      "points": [
+        "p32",
+        "p33",
+        "p34",
+        "a4.center"
+      ]
+    },
+    "curves": [
+      "a4"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l12"
+      ],
+      "dimensions": [],
+      "points": [
+        "p35",
+        "p36"
+      ]
+    },
+    "curves": [
+      "l12"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k5"
+    ],
+    "created": {
+      "constraints": [
+        "k5"
+      ],
+      "curves": [
+        "a5"
+      ],
+      "dimensions": [],
+      "points": [
+        "p37",
+        "p38",
+        "p39",
+        "a5.center"
+      ]
+    },
+    "curves": [
+      "a5"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l13"
+      ],
+      "dimensions": [],
+      "points": [
+        "p40",
+        "p41"
+      ]
+    },
+    "curves": [
+      "l13"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k6"
+    ],
+    "created": {
+      "constraints": [
+        "k6"
+      ],
+      "curves": [
+        "a6"
+      ],
+      "dimensions": [],
+      "points": [
+        "p42",
+        "p43",
+        "p44"
+      ]
+    },
+    "curves": [
+      "a6"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l14"
+      ],
+      "dimensions": [],
+      "points": [
+        "p45",
+        "p46"
+      ]
+    },
+    "curves": [
+      "l14"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k7"
+    ],
+    "created": {
+      "constraints": [
+        "k7"
+      ],
+      "curves": [
+        "a7"
+      ],
+      "dimensions": [],
+      "points": [
+        "p47",
+        "p48",
+        "p49"
+      ]
+    },
+    "curves": [
+      "a7"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l15"
+      ],
+      "dimensions": [],
+      "points": [
+        "p50",
+        "p51"
+      ]
+    },
+    "curves": [
+      "l15"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k8"
+    ],
+    "created": {
+      "constraints": [
+        "k8"
+      ],
+      "curves": [
+        "a8"
+      ],
+      "dimensions": [],
+      "points": [
+        "p52",
+        "p53",
+        "p54",
+        "a8.center"
+      ]
+    },
+    "curves": [
+      "a8"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l16"
+      ],
+      "dimensions": [],
+      "points": [
+        "p55",
+        "p56"
+      ]
+    },
+    "curves": [
+      "l16"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k9"
+    ],
+    "created": {
+      "constraints": [
+        "k9"
+      ],
+      "curves": [
+        "a9"
+      ],
+      "dimensions": [],
+      "points": [
+        "p57",
+        "p58",
+        "p59",
+        "a9.center"
+      ]
+    },
+    "curves": [
+      "a9"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l17"
+      ],
+      "dimensions": [],
+      "points": [
+        "p60",
+        "p61"
+      ]
+    },
+    "curves": [
+      "l17"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [
+      "k10"
+    ],
+    "created": {
+      "constraints": [
+        "k10"
+      ],
+      "curves": [
+        "a10"
+      ],
+      "dimensions": [],
+      "points": [
+        "p62",
+        "p63",
+        "p64",
+        "a10.center"
+      ]
+    },
+    "curves": [
+      "a10"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "constraints": [],
+    "created": {
+      "constraints": [],
+      "curves": [
+        "l18"
+      ],
+      "dimensions": [],
+      "points": [
+        "p65",
+        "p66"
+      ]
+    },
+    "curves": [
+      "l18"
+    ],
+    "sketch": {
+      "dof": 0,
+      "solved": true
+    }
+  },
+  {
+    "dof": 0,
+    "failing": [],
+    "planar_dof": 0,
+    "profiles": 2,
+    "status": "solved",
+    "wires_solve": null
+  },
+  {
+    "profiles": 2,
+    "sketch": 11
+  },
+  {
+    "bodies": [
+      "Backing",
+      "Frame1",
+      "Frame2",
+      "Frame3",
+      "Frame4",
+      "Frame5"
+    ],
+    "changed_bodies": [],
+    "created_bodies": [
+      "Frame5"
+    ],
+    "feature": 12,
+    "ms": 6.4403749999999995,
+    "name": "Frame5",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Backing",
+      "Frame1",
+      "Frame2",
+      "Frame3",
+      "Frame4",
+      "Frame5"
+    ],
+    "changed_bodies": [
+      "Backing",
+      "Frame1",
+      "Frame2",
+      "Frame3",
+      "Frame4",
+      "Frame5"
+    ],
+    "created_bodies": [],
+    "feature": 13,
+    "ms": 15.888167000000001,
+    "name": "Clearance1",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Backing",
+      "Frame1",
+      "Frame2",
+      "Frame3",
+      "Frame4",
+      "Frame5"
+    ],
+    "changed_bodies": [
+      "Backing",
+      "Frame1",
+      "Frame2",
+      "Frame3",
+      "Frame4",
+      "Frame5"
+    ],
+    "created_bodies": [],
+    "feature": 14,
+    "ms": 13.214208,
+    "name": "Clearance2",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Backing",
+      "Frame1",
+      "Frame2",
+      "Frame3",
+      "Frame4",
+      "Frame5"
+    ],
+    "changed_bodies": [
+      "Backing",
+      "Frame1",
+      "Frame2",
+      "Frame3",
+      "Frame4",
+      "Frame5"
+    ],
+    "created_bodies": [],
+    "feature": 15,
+    "ms": 13.9375,
+    "name": "Clearance3",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Backing",
+      "Frame1",
+      "Frame2",
+      "Frame3",
+      "Frame4",
+      "Frame5"
+    ],
+    "changed_bodies": [
+      "Backing",
+      "Frame1",
+      "Frame2",
+      "Frame3",
+      "Frame4",
+      "Frame5"
+    ],
+    "created_bodies": [],
+    "feature": 16,
+    "ms": 13.670959,
+    "name": "Clearance4",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Backing",
+      "Frame1",
+      "Frame2",
+      "Frame3",
+      "Frame4",
+      "Frame5"
+    ],
+    "changed_bodies": [
+      "Backing",
+      "Frame1",
+      "Frame2",
+      "Frame3",
+      "Frame4",
+      "Frame5"
+    ],
+    "created_bodies": [],
+    "feature": 17,
+    "ms": 14.15825,
+    "name": "Clearance5",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Backing",
+      "Frame1",
+      "Frame2",
+      "Frame3",
+      "Frame4",
+      "Frame5"
+    ],
+    "changed_bodies": [
+      "Backing",
+      "Frame1",
+      "Frame2",
+      "Frame3",
+      "Frame4",
+      "Frame5"
+    ],
+    "created_bodies": [],
+    "feature": 18,
+    "ms": 13.701082999999999,
+    "name": "Clearance6",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Backing",
+      "Frame1",
+      "Frame2",
+      "Frame3",
+      "Frame4",
+      "Frame5"
+    ],
+    "changed_bodies": [
+      "Backing",
+      "Frame1",
+      "Frame2",
+      "Frame3",
+      "Frame4",
+      "Frame5"
+    ],
+    "created_bodies": [],
+    "feature": 19,
+    "ms": 13.776584,
+    "name": "Clearance7",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Backing",
+      "Frame1",
+      "Frame2",
+      "Frame3",
+      "Frame4",
+      "Frame5"
+    ],
+    "changed_bodies": [
+      "Backing",
+      "Frame1",
+      "Frame2",
+      "Frame3",
+      "Frame4",
+      "Frame5"
+    ],
+    "created_bodies": [],
+    "feature": 20,
+    "ms": 13.95625,
+    "name": "Clearance8",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Backing",
+      "Frame1",
+      "Frame2",
+      "Frame3",
+      "Frame4",
+      "Frame5"
+    ],
+    "changed_bodies": [
+      "Backing",
+      "Frame1",
+      "Frame2",
+      "Frame3",
+      "Frame4",
+      "Frame5"
+    ],
+    "created_bodies": [],
+    "feature": 21,
+    "ms": 15.072000000000001,
+    "name": "Clearance9",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Backing",
+      "Frame1",
+      "Frame2",
+      "Frame3",
+      "Frame4",
+      "Frame5"
+    ],
+    "changed_bodies": [
+      "Backing",
+      "Frame1",
+      "Frame2",
+      "Frame3",
+      "Frame4",
+      "Frame5"
+    ],
+    "created_bodies": [],
+    "feature": 22,
+    "ms": 15.130292,
+    "name": "Clearance10",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Backing",
+      "Frame1",
+      "Frame2",
+      "Frame3",
+      "Frame4",
+      "Frame5"
+    ],
+    "changed_bodies": [
+      "Backing",
+      "Frame1",
+      "Frame2",
+      "Frame3",
+      "Frame4",
+      "Frame5"
+    ],
+    "created_bodies": [],
+    "feature": 23,
+    "ms": 14.943916999999999,
+    "name": "Clearance11",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Backing",
+      "Frame1",
+      "Frame2",
+      "Frame3",
+      "Frame4",
+      "Frame5"
+    ],
+    "changed_bodies": [
+      "Backing",
+      "Frame1",
+      "Frame2",
+      "Frame3",
+      "Frame4",
+      "Frame5"
+    ],
+    "created_bodies": [],
+    "feature": 24,
+    "ms": 15.948208,
+    "name": "Clearance12",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Backing",
+      "Frame1",
+      "Frame2",
+      "Frame3",
+      "Frame4",
+      "Frame5"
+    ],
+    "changed_bodies": [
+      "Backing",
+      "Frame1",
+      "Frame2",
+      "Frame3",
+      "Frame4",
+      "Frame5"
+    ],
+    "created_bodies": [],
+    "feature": 25,
+    "ms": 14.533582999999998,
+    "name": "Clearance13",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Backing",
+      "Frame1",
+      "Frame2",
+      "Frame3",
+      "Frame4",
+      "Frame5"
+    ],
+    "changed_bodies": [
+      "Backing",
+      "Frame1",
+      "Frame2",
+      "Frame3",
+      "Frame4",
+      "Frame5"
+    ],
+    "created_bodies": [],
+    "feature": 26,
+    "ms": 15.293833999999999,
+    "name": "Clearance14",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Backing",
+      "Frame1",
+      "Frame2",
+      "Frame3",
+      "Frame4",
+      "Frame5"
+    ],
+    "changed_bodies": [
+      "Backing",
+      "Frame1",
+      "Frame2",
+      "Frame3",
+      "Frame4",
+      "Frame5"
+    ],
+    "created_bodies": [],
+    "feature": 27,
+    "ms": 14.828959,
+    "name": "Clearance15",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "bodies": [
+      "Backing",
+      "Frame1",
+      "Frame2",
+      "Frame3",
+      "Frame4",
+      "Frame5"
+    ],
+    "changed_bodies": [
+      "Backing",
+      "Frame1",
+      "Frame2",
+      "Frame3",
+      "Frame4",
+      "Frame5"
+    ],
+    "created_bodies": [],
+    "feature": 28,
+    "ms": 16.375,
+    "name": "Clearance16",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "boolean_ms": 252.714,
+    "budget_exceeded": false,
+    "budget_s": 240.0,
+    "checked": 6,
+    "count": 0,
+    "interferences": [],
+    "ms": 70.051,
+    "pairs_below_threshold": 0,
+    "pairs_candidate": 5,
+    "pairs_cleared": 0,
+    "pairs_excluded": 0,
+    "pairs_intersected": 5,
+    "pairs_not_checked": 0,
+    "skipped_pairs": 0,
+    "slowest": [
+      {
+        "a": "Frame2",
+        "b": "Frame3",
+        "boolean_ms": 53.488,
+        "ms": 53.497,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Frame1",
+        "b": "Frame2",
+        "boolean_ms": 53.223,
+        "ms": 53.236,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Frame3",
+        "b": "Frame4",
+        "boolean_ms": 52.781,
+        "ms": 52.783,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Frame4",
+        "b": "Frame5",
+        "boolean_ms": 50.304,
+        "ms": 50.307,
+        "tessellate_ms": 0.0
+      },
+      {
+        "a": "Backing",
+        "b": "Frame1",
+        "boolean_ms": 42.918,
+        "ms": 42.924,
+        "tessellate_ms": 0.0
+      }
+    ],
+    "tessellate_ms": 0.0,
+    "threads": 5,
+    "truncated": false,
+    "unchecked": []
+  },
+  {
+    "bodies": [
+      {
+        "area_mm2": 757001.7903461056,
+        "bbox": {
+          "max": [
+            1180.0,
+            525.8210632201,
+            7.105427357601002e-15
+          ],
+          "min": [
+            -20.0,
+            -50.0,
+            -18.25625
+          ]
+        },
+        "center_of_mass": [
+          489.02936057913377,
+          119.84402534732482,
+          -9.128124999999999
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 84,
+        "face_types": {
+          "cylinder": 18,
+          "plane": 12
+        },
+        "faces": 30,
+        "kernel": {
+          "edges": 84,
+          "faces": 30,
+          "shells": 1,
+          "vertices": 56
+        },
+        "mass_g": 8074.340333537908,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Backing",
+        "notes": [],
+        "vertices": 56,
+        "volume_mm3": 6259178.553130161
+      },
+      {
+        "area_mm2": 421614.7526759566,
+        "bbox": {
+          "max": [
+            1180.0,
+            525.8210632201,
+            18.256250000000016
+          ],
+          "min": [
+            -20.0,
+            -50.0,
+            -9.797174393161524e-16
+          ]
+        },
+        "center_of_mass": [
+          540.411590649171,
+          116.79481921054364,
+          9.128125000000011
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 132,
+        "face_types": {
+          "cylinder": 26,
+          "plane": 20
+        },
+        "faces": 46,
+        "kernel": {
+          "edges": 132,
+          "faces": 46,
+          "shells": 1,
+          "vertices": 88
+        },
+        "mass_g": 3433.883396694483,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Frame1",
+        "notes": [],
+        "vertices": 88,
+        "volume_mm3": 2661925.1137166535
+      },
+      {
+        "area_mm2": 421614.7526759566,
+        "bbox": {
+          "max": [
+            1180.0,
+            525.8210632201,
+            36.51250000000002
+          ],
+          "min": [
+            -20.0,
+            -50.0,
+            18.25625
+          ]
+        },
+        "center_of_mass": [
+          540.411590649171,
+          116.79481921054364,
+          27.384375000000013
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 132,
+        "face_types": {
+          "cylinder": 26,
+          "plane": 20
+        },
+        "faces": 46,
+        "kernel": {
+          "edges": 132,
+          "faces": 46,
+          "shells": 1,
+          "vertices": 88
+        },
+        "mass_g": 3433.883396694483,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Frame2",
+        "notes": [],
+        "vertices": 88,
+        "volume_mm3": 2661925.1137166535
+      },
+      {
+        "area_mm2": 421614.7526759566,
+        "bbox": {
+          "max": [
+            1180.0,
+            525.8210632201,
+            54.76875000000002
+          ],
+          "min": [
+            -20.0,
+            -50.0,
+            36.5125
+          ]
+        },
+        "center_of_mass": [
+          540.411590649171,
+          116.7948192105436,
+          45.640625000000014
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 132,
+        "face_types": {
+          "cylinder": 26,
+          "plane": 20
+        },
+        "faces": 46,
+        "kernel": {
+          "edges": 132,
+          "faces": 46,
+          "shells": 1,
+          "vertices": 88
+        },
+        "mass_g": 3433.8833966944817,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Frame3",
+        "notes": [],
+        "vertices": 88,
+        "volume_mm3": 2661925.1137166526
+      },
+      {
+        "area_mm2": 421614.7526759566,
+        "bbox": {
+          "max": [
+            1180.0,
+            525.8210632201,
+            73.02500000000003
+          ],
+          "min": [
+            -20.0,
+            -50.0,
+            54.768750000000004
+          ]
+        },
+        "center_of_mass": [
+          540.4115906491709,
+          116.79481921054362,
+          63.896875000000016
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 132,
+        "face_types": {
+          "cylinder": 26,
+          "plane": 20
+        },
+        "faces": 46,
+        "kernel": {
+          "edges": 132,
+          "faces": 46,
+          "shells": 1,
+          "vertices": 88
+        },
+        "mass_g": 3433.8833966944794,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Frame4",
+        "notes": [],
+        "vertices": 88,
+        "volume_mm3": 2661925.1137166508
+      },
+      {
+        "area_mm2": 421614.7526759566,
+        "bbox": {
+          "max": [
+            1180.0,
+            525.8210632201,
+            91.28125000000003
+          ],
+          "min": [
+            -20.0,
+            -50.0,
+            73.025
+          ]
+        },
+        "center_of_mass": [
+          540.4115906491709,
+          116.79481921054364,
+          82.15312500000002
+        ],
+        "closed": true,
+        "density_g_cm3": 1.29,
+        "edges": 132,
+        "face_types": {
+          "cylinder": 26,
+          "plane": 20
+        },
+        "faces": 46,
+        "kernel": {
+          "edges": 132,
+          "faces": 46,
+          "shells": 1,
+          "vertices": 88
+        },
+        "mass_g": 3433.883396694483,
+        "material": "Default",
+        "measured_by": "smlib",
+        "name": "Frame5",
+        "notes": [],
+        "vertices": 88,
+        "volume_mm3": 2661925.1137166535
+      }
+    ],
+    "body_count": 6,
+    "total": {
+      "area_mm2": 2865075.5537258885,
+      "edges": 744,
+      "faces": 260,
+      "mass_g": 25243.75731701032,
+      "open_bodies_skipped": 0,
+      "vertices": 496,
+      "volume_mm3": 19568804.12171343
+    }
+  }
+]

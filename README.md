@@ -1,0 +1,30 @@
+# Stackable PV form · Rev B · 48 × 48 in CNC
+
+One closed frame per layer. The backing has the identical outside contour and 16 bolt holes, with no cavity cut. All dimensions are millimetres. See solar-mold.pdf for dimensions and assembly. The earlier separate rail files are superseded.
+
+## Budget plywood build
+
+Buy two flat 48 × 96 in sheets of 23/32 in plywood with sound edges. Crosscut across the long axis allowing for saw kerf. Use three half sheets, leaving the fourth for spares. If buying half sheets compare the price for three. Inspect for voids at the narrow 20 mm ends and seal all exposed wood. Actual stock thickness governs pour depth.
+
+| Job | Runs | Output per blank |
+|---|---:|---|
+| A-mm.dxf | 2 | Two single-piece frames |
+| B-mm.dxf | 1 | One single-piece frame and one solid backing |
+
+Five frames at 18.25625 give 91.28 mm and about 17.99 L. True 19.05 mm stock gives 95.25 mm and 18.77 L. The backing adds no pour depth. Use extra-layer-mm.dxf only to cut additional individual frames.
+
+The optional one-inch CAD assembly uses four frames and a backing all at 25.4 mm. For this version run A twice and backing-mm.dxf once on a separate offcut. Four frames produce 101.6 mm and about 20.02 L. The backing can be a different thickness if supported flat. With MDF, completely seal faces, edges, holes and countersinks before exposure to water. Reject swollen or distorted parts. Trial the release before planning repeat use.
+
+## CAM and assembly
+
+1. DXFs use lower left stock zero, 1:1 mm. Use blanks at least 1217 × 1205 for jobs A and B, or 1217 × 605 for a single part file. Keep the uncut 48 in width along X. Part envelope 1200 × 575.82. The blank dimensions assume flush hold-down and no added lead-in allowance.
+2. For a 6.35 mm cutter the tool center spans X 5.825 to 1212.175 and Y 16.825 to 1198.996 on paired jobs. Confirm actual machine limits, clearances, spoilboard and hold-down. Do not add outward leads at the narrow margins. Simulate the toolpaths, including any lead moves. Set feeds, stepdown and cut depth for your tooling and measured sheet.
+3. Bore BORE_7MM through, then cut PROFILE_INSIDE on the cavity side, then PROFILE_OUTSIDE on the waste side. Retain the frame, center waste and perimeter with tabs or equivalent hold-down. The solid backing intentionally has no inside path. Countersink only the top frame to match M6 flat heads.
+4. Dry stack without glue. Align the cavity edges carefully using a straightedge. Use 16 M6 bolts with washers and nuts below. Choose length from the actual full stack plus hardware and thread allowance. Support the backing continuously with recesses for nuts. Seal seams and use a compatible form release. Trial-fill to check movement and leaks before screeding level.
+5. Once the concrete has sufficient stripping strength, support it, remove fasteners and lift one frame straight off at a time. There is no draft. Seepage between layers or misalignment can lock the casting in place. Avoid levering on the pads.
+
+## Design limits and reproduction
+
+The supplied photos and 15° angle guided this prototype. The original dimensions could not be confirmed. Verify the 1160 length and the pad spacing with the actual panel. The pads have no anchor features. No physical casting, load rating, reinforcement or anchorage design has been verified.
+
+Run python3 generate.py with SolidCraft CLI to regenerate the default model, report and DXFs. Optional arguments are frame thickness in mm and layer count, e.g. python3 generate.py 25.4 4. Run in a separate directory for variants. The two CNC jobs always describe the same 2D profiles. Run python3 verify.py for the layout comparison. Run python3 drawings.py with ReportLab for the default Rev B drawing set.

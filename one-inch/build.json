@@ -1,0 +1,2504 @@
+[
+ {
+  "command": "parameters.add",
+  "params": {
+   "name": "stock",
+   "expression": "25.4 mm"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": "XY",
+   "offset": "-1*stock",
+   "name": "BackingOutline"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "-20.0000000000 mm + 0*stock",
+     "-50.0000000000 mm + 0*stock"
+    ],
+    [
+     "1180.0000000000 mm + 0*stock",
+     "-50.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "1180.0000000000 mm + 0*stock",
+     "-50.0000000000 mm + 0*stock"
+    ],
+    [
+     "1180.0000000000 mm + 0*stock",
+     "215.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "1180.0000000000 mm + 0*stock",
+     "215.0000000000 mm + 0*stock"
+    ],
+    [
+     "1160.0000000000 mm + 0*stock",
+     "215.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "1160.0000000000 mm + 0*stock",
+     "215.0000000000 mm + 0*stock"
+    ],
+    [
+     "1000.0000000000 mm + 0*stock",
+     "257.8718707890 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "1000.0000000000 mm + 0*stock",
+     "257.8718707890 mm + 0*stock"
+    ],
+    [
+     "1000.0000000000 mm + 0*stock",
+     "170.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "1000.0000000000 mm + 0*stock",
+    "170.0000000000 mm + 0*stock"
+   ],
+   "end": [
+    "990.0000000000 mm + 0*stock",
+    "160.0000000000 mm + 0*stock"
+   ],
+   "through": [
+    "997.0710678119 mm + 0*stock",
+    "162.9289321881 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "990.0000000000 mm + 0*stock",
+     "160.0000000000 mm + 0*stock"
+    ],
+    [
+     "333.9502627827 mm + 0*stock",
+     "160.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "333.9502627827 mm + 0*stock",
+    "160.0000000000 mm + 0*stock"
+   ],
+   "end": [
+    "244.6794638080 mm + 0*stock",
+    "222.5080863841 mm + 0*stock"
+   ],
+   "through": [
+    "279.4605013293 mm + 0*stock",
+    "177.1805557925 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "244.6794638080 mm + 0*stock",
+     "222.5080863841 mm + 0*stock"
+    ],
+    [
+     "142.0000000000 mm + 0*stock",
+     "487.7722778949 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "142.0000000000 mm + 0*stock",
+     "487.7722778949 mm + 0*stock"
+    ],
+    [
+     "0.0000000000 mm + 0*stock",
+     "525.8210632201 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "0.0000000000 mm + 0*stock",
+     "525.8210632201 mm + 0*stock"
+    ],
+    [
+     "-20.0000000000 mm + 0*stock",
+     "525.8210632201 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "-20.0000000000 mm + 0*stock",
+     "525.8210632201 mm + 0*stock"
+    ],
+    [
+     "-20.0000000000 mm + 0*stock",
+     "-50.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.solve",
+  "params": {}
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Backing",
+   "body_name": "Backing",
+   "operation": "new",
+   "distance": "stock"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": "XY",
+   "offset": "0*stock",
+   "name": "Frame1Outline"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "-20.0000000000 mm + 0*stock",
+     "-50.0000000000 mm + 0*stock"
+    ],
+    [
+     "1180.0000000000 mm + 0*stock",
+     "-50.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "1180.0000000000 mm + 0*stock",
+     "-50.0000000000 mm + 0*stock"
+    ],
+    [
+     "1180.0000000000 mm + 0*stock",
+     "215.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "1180.0000000000 mm + 0*stock",
+     "215.0000000000 mm + 0*stock"
+    ],
+    [
+     "1160.0000000000 mm + 0*stock",
+     "215.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "1160.0000000000 mm + 0*stock",
+     "215.0000000000 mm + 0*stock"
+    ],
+    [
+     "1000.0000000000 mm + 0*stock",
+     "257.8718707890 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "1000.0000000000 mm + 0*stock",
+     "257.8718707890 mm + 0*stock"
+    ],
+    [
+     "1000.0000000000 mm + 0*stock",
+     "170.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "1000.0000000000 mm + 0*stock",
+    "170.0000000000 mm + 0*stock"
+   ],
+   "end": [
+    "990.0000000000 mm + 0*stock",
+    "160.0000000000 mm + 0*stock"
+   ],
+   "through": [
+    "997.0710678119 mm + 0*stock",
+    "162.9289321881 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "990.0000000000 mm + 0*stock",
+     "160.0000000000 mm + 0*stock"
+    ],
+    [
+     "333.9502627827 mm + 0*stock",
+     "160.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "333.9502627827 mm + 0*stock",
+    "160.0000000000 mm + 0*stock"
+   ],
+   "end": [
+    "244.6794638080 mm + 0*stock",
+    "222.5080863841 mm + 0*stock"
+   ],
+   "through": [
+    "279.4605013293 mm + 0*stock",
+    "177.1805557925 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "244.6794638080 mm + 0*stock",
+     "222.5080863841 mm + 0*stock"
+    ],
+    [
+     "142.0000000000 mm + 0*stock",
+     "487.7722778949 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "142.0000000000 mm + 0*stock",
+     "487.7722778949 mm + 0*stock"
+    ],
+    [
+     "0.0000000000 mm + 0*stock",
+     "525.8210632201 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "0.0000000000 mm + 0*stock",
+     "525.8210632201 mm + 0*stock"
+    ],
+    [
+     "-20.0000000000 mm + 0*stock",
+     "525.8210632201 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "-20.0000000000 mm + 0*stock",
+     "525.8210632201 mm + 0*stock"
+    ],
+    [
+     "-20.0000000000 mm + 0*stock",
+     "-50.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "8.0000000000 mm + 0*stock",
+    "-0.0000000000 mm + 0*stock"
+   ],
+   "end": [
+    "0.0000000000 mm + 0*stock",
+    "8.0000000000 mm + 0*stock"
+   ],
+   "through": [
+    "2.3431457505 mm + 0*stock",
+    "2.3431457505 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "0.0000000000 mm + 0*stock",
+     "8.0000000000 mm + 0*stock"
+    ],
+    [
+     "-0.0000000000 mm + 0*stock",
+     "465.3952602374 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "-0.0000000000 mm + 0*stock",
+    "465.3952602374 mm + 0*stock"
+   ],
+   "end": [
+    "10.0705523608 mm + 0*stock",
+    "473.1226668477 mm + 0*stock"
+   ],
+   "through": [
+    "3.1299085679 mm + 0*stock",
+    "471.7420869597 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "10.0705523608 mm + 0*stock",
+     "473.1226668477 mm + 0*stock"
+    ],
+    [
+     "105.9773667325 mm + 0*stock",
+     "447.4245133882 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "105.9773667325 mm + 0*stock",
+    "447.4245133882 mm + 0*stock"
+   ],
+   "end": [
+    "111.4243553379 mm + 0*stock",
+    "442.4332679245 mm + 0*stock"
+   ],
+   "through": [
+    "109.3115360326 mm + 0*stock",
+    "445.5953254723 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "111.4243553379 mm + 0*stock",
+     "442.4332679245 mm + 0*stock"
+    ],
+    [
+     "197.6948327687 mm + 0*stock",
+     "205.4070792178 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "197.6948327687 mm + 0*stock",
+    "205.4070792178 mm + 0*stock"
+   ],
+   "end": [
+    "333.9502627827 mm + 0*stock",
+    "110.0000000000 mm + 0*stock"
+   ],
+   "through": [
+    "250.7816795118 mm + 0*stock",
+    "136.2229535781 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "333.9502627827 mm + 0*stock",
+     "110.0000000000 mm + 0*stock"
+    ],
+    [
+     "990.0000000000 mm + 0*stock",
+     "110.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "990.0000000000 mm + 0*stock",
+    "110.0000000000 mm + 0*stock"
+   ],
+   "end": [
+    "1050.0000000000 mm + 0*stock",
+    "170.0000000000 mm + 0*stock"
+   ],
+   "through": [
+    "1032.4264068712 mm + 0*stock",
+    "127.5735931288 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "1050.0000000000 mm + 0*stock",
+     "170.0000000000 mm + 0*stock"
+    ],
+    [
+     "1050.0000000000 mm + 0*stock",
+     "184.0486081847 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "1050.0000000000 mm + 0*stock",
+    "184.0486081847 mm + 0*stock"
+   ],
+   "end": [
+    "1060.0705523608 mm + 0*stock",
+    "191.7760147950 mm + 0*stock"
+   ],
+   "through": [
+    "1053.1299085679 mm + 0*stock",
+    "190.3954349070 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "1060.0705523608 mm + 0*stock",
+     "191.7760147950 mm + 0*stock"
+    ],
+    [
+     "1154.0705523608 mm + 0*stock",
+     "166.5887907065 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "1154.0705523608 mm + 0*stock",
+    "166.5887907065 mm + 0*stock"
+   ],
+   "end": [
+    "1160.0000000000 mm + 0*stock",
+    "158.8613840962 mm + 0*stock"
+   ],
+   "through": [
+    "1158.3468267223 mm + 0*stock",
+    "163.7314755282 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "1160.0000000000 mm + 0*stock",
+     "158.8613840962 mm + 0*stock"
+    ],
+    [
+     "1160.0000000000 mm + 0*stock",
+     "8.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "1160.0000000000 mm + 0*stock",
+    "8.0000000000 mm + 0*stock"
+   ],
+   "end": [
+    "1152.0000000000 mm + 0*stock",
+    "-0.0000000000 mm + 0*stock"
+   ],
+   "through": [
+    "1157.6568542495 mm + 0*stock",
+    "2.3431457505 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "1152.0000000000 mm + 0*stock",
+     "-0.0000000000 mm + 0*stock"
+    ],
+    [
+     "8.0000000000 mm + 0*stock",
+     "-0.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.solve",
+  "params": {}
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Frame1",
+   "body_name": "Frame1",
+   "operation": "new",
+   "distance": "stock"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": "XY",
+   "offset": "1*stock",
+   "name": "Frame2Outline"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "-20.0000000000 mm + 0*stock",
+     "-50.0000000000 mm + 0*stock"
+    ],
+    [
+     "1180.0000000000 mm + 0*stock",
+     "-50.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "1180.0000000000 mm + 0*stock",
+     "-50.0000000000 mm + 0*stock"
+    ],
+    [
+     "1180.0000000000 mm + 0*stock",
+     "215.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "1180.0000000000 mm + 0*stock",
+     "215.0000000000 mm + 0*stock"
+    ],
+    [
+     "1160.0000000000 mm + 0*stock",
+     "215.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "1160.0000000000 mm + 0*stock",
+     "215.0000000000 mm + 0*stock"
+    ],
+    [
+     "1000.0000000000 mm + 0*stock",
+     "257.8718707890 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "1000.0000000000 mm + 0*stock",
+     "257.8718707890 mm + 0*stock"
+    ],
+    [
+     "1000.0000000000 mm + 0*stock",
+     "170.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "1000.0000000000 mm + 0*stock",
+    "170.0000000000 mm + 0*stock"
+   ],
+   "end": [
+    "990.0000000000 mm + 0*stock",
+    "160.0000000000 mm + 0*stock"
+   ],
+   "through": [
+    "997.0710678119 mm + 0*stock",
+    "162.9289321881 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "990.0000000000 mm + 0*stock",
+     "160.0000000000 mm + 0*stock"
+    ],
+    [
+     "333.9502627827 mm + 0*stock",
+     "160.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "333.9502627827 mm + 0*stock",
+    "160.0000000000 mm + 0*stock"
+   ],
+   "end": [
+    "244.6794638080 mm + 0*stock",
+    "222.5080863841 mm + 0*stock"
+   ],
+   "through": [
+    "279.4605013293 mm + 0*stock",
+    "177.1805557925 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "244.6794638080 mm + 0*stock",
+     "222.5080863841 mm + 0*stock"
+    ],
+    [
+     "142.0000000000 mm + 0*stock",
+     "487.7722778949 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "142.0000000000 mm + 0*stock",
+     "487.7722778949 mm + 0*stock"
+    ],
+    [
+     "0.0000000000 mm + 0*stock",
+     "525.8210632201 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "0.0000000000 mm + 0*stock",
+     "525.8210632201 mm + 0*stock"
+    ],
+    [
+     "-20.0000000000 mm + 0*stock",
+     "525.8210632201 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "-20.0000000000 mm + 0*stock",
+     "525.8210632201 mm + 0*stock"
+    ],
+    [
+     "-20.0000000000 mm + 0*stock",
+     "-50.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "8.0000000000 mm + 0*stock",
+    "-0.0000000000 mm + 0*stock"
+   ],
+   "end": [
+    "0.0000000000 mm + 0*stock",
+    "8.0000000000 mm + 0*stock"
+   ],
+   "through": [
+    "2.3431457505 mm + 0*stock",
+    "2.3431457505 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "0.0000000000 mm + 0*stock",
+     "8.0000000000 mm + 0*stock"
+    ],
+    [
+     "-0.0000000000 mm + 0*stock",
+     "465.3952602374 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "-0.0000000000 mm + 0*stock",
+    "465.3952602374 mm + 0*stock"
+   ],
+   "end": [
+    "10.0705523608 mm + 0*stock",
+    "473.1226668477 mm + 0*stock"
+   ],
+   "through": [
+    "3.1299085679 mm + 0*stock",
+    "471.7420869597 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "10.0705523608 mm + 0*stock",
+     "473.1226668477 mm + 0*stock"
+    ],
+    [
+     "105.9773667325 mm + 0*stock",
+     "447.4245133882 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "105.9773667325 mm + 0*stock",
+    "447.4245133882 mm + 0*stock"
+   ],
+   "end": [
+    "111.4243553379 mm + 0*stock",
+    "442.4332679245 mm + 0*stock"
+   ],
+   "through": [
+    "109.3115360326 mm + 0*stock",
+    "445.5953254723 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "111.4243553379 mm + 0*stock",
+     "442.4332679245 mm + 0*stock"
+    ],
+    [
+     "197.6948327687 mm + 0*stock",
+     "205.4070792178 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "197.6948327687 mm + 0*stock",
+    "205.4070792178 mm + 0*stock"
+   ],
+   "end": [
+    "333.9502627827 mm + 0*stock",
+    "110.0000000000 mm + 0*stock"
+   ],
+   "through": [
+    "250.7816795118 mm + 0*stock",
+    "136.2229535781 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "333.9502627827 mm + 0*stock",
+     "110.0000000000 mm + 0*stock"
+    ],
+    [
+     "990.0000000000 mm + 0*stock",
+     "110.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "990.0000000000 mm + 0*stock",
+    "110.0000000000 mm + 0*stock"
+   ],
+   "end": [
+    "1050.0000000000 mm + 0*stock",
+    "170.0000000000 mm + 0*stock"
+   ],
+   "through": [
+    "1032.4264068712 mm + 0*stock",
+    "127.5735931288 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "1050.0000000000 mm + 0*stock",
+     "170.0000000000 mm + 0*stock"
+    ],
+    [
+     "1050.0000000000 mm + 0*stock",
+     "184.0486081847 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "1050.0000000000 mm + 0*stock",
+    "184.0486081847 mm + 0*stock"
+   ],
+   "end": [
+    "1060.0705523608 mm + 0*stock",
+    "191.7760147950 mm + 0*stock"
+   ],
+   "through": [
+    "1053.1299085679 mm + 0*stock",
+    "190.3954349070 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "1060.0705523608 mm + 0*stock",
+     "191.7760147950 mm + 0*stock"
+    ],
+    [
+     "1154.0705523608 mm + 0*stock",
+     "166.5887907065 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "1154.0705523608 mm + 0*stock",
+    "166.5887907065 mm + 0*stock"
+   ],
+   "end": [
+    "1160.0000000000 mm + 0*stock",
+    "158.8613840962 mm + 0*stock"
+   ],
+   "through": [
+    "1158.3468267223 mm + 0*stock",
+    "163.7314755282 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "1160.0000000000 mm + 0*stock",
+     "158.8613840962 mm + 0*stock"
+    ],
+    [
+     "1160.0000000000 mm + 0*stock",
+     "8.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "1160.0000000000 mm + 0*stock",
+    "8.0000000000 mm + 0*stock"
+   ],
+   "end": [
+    "1152.0000000000 mm + 0*stock",
+    "-0.0000000000 mm + 0*stock"
+   ],
+   "through": [
+    "1157.6568542495 mm + 0*stock",
+    "2.3431457505 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "1152.0000000000 mm + 0*stock",
+     "-0.0000000000 mm + 0*stock"
+    ],
+    [
+     "8.0000000000 mm + 0*stock",
+     "-0.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.solve",
+  "params": {}
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Frame2",
+   "body_name": "Frame2",
+   "operation": "new",
+   "distance": "stock"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": "XY",
+   "offset": "2*stock",
+   "name": "Frame3Outline"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "-20.0000000000 mm + 0*stock",
+     "-50.0000000000 mm + 0*stock"
+    ],
+    [
+     "1180.0000000000 mm + 0*stock",
+     "-50.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "1180.0000000000 mm + 0*stock",
+     "-50.0000000000 mm + 0*stock"
+    ],
+    [
+     "1180.0000000000 mm + 0*stock",
+     "215.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "1180.0000000000 mm + 0*stock",
+     "215.0000000000 mm + 0*stock"
+    ],
+    [
+     "1160.0000000000 mm + 0*stock",
+     "215.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "1160.0000000000 mm + 0*stock",
+     "215.0000000000 mm + 0*stock"
+    ],
+    [
+     "1000.0000000000 mm + 0*stock",
+     "257.8718707890 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "1000.0000000000 mm + 0*stock",
+     "257.8718707890 mm + 0*stock"
+    ],
+    [
+     "1000.0000000000 mm + 0*stock",
+     "170.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "1000.0000000000 mm + 0*stock",
+    "170.0000000000 mm + 0*stock"
+   ],
+   "end": [
+    "990.0000000000 mm + 0*stock",
+    "160.0000000000 mm + 0*stock"
+   ],
+   "through": [
+    "997.0710678119 mm + 0*stock",
+    "162.9289321881 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "990.0000000000 mm + 0*stock",
+     "160.0000000000 mm + 0*stock"
+    ],
+    [
+     "333.9502627827 mm + 0*stock",
+     "160.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "333.9502627827 mm + 0*stock",
+    "160.0000000000 mm + 0*stock"
+   ],
+   "end": [
+    "244.6794638080 mm + 0*stock",
+    "222.5080863841 mm + 0*stock"
+   ],
+   "through": [
+    "279.4605013293 mm + 0*stock",
+    "177.1805557925 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "244.6794638080 mm + 0*stock",
+     "222.5080863841 mm + 0*stock"
+    ],
+    [
+     "142.0000000000 mm + 0*stock",
+     "487.7722778949 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "142.0000000000 mm + 0*stock",
+     "487.7722778949 mm + 0*stock"
+    ],
+    [
+     "0.0000000000 mm + 0*stock",
+     "525.8210632201 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "0.0000000000 mm + 0*stock",
+     "525.8210632201 mm + 0*stock"
+    ],
+    [
+     "-20.0000000000 mm + 0*stock",
+     "525.8210632201 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "-20.0000000000 mm + 0*stock",
+     "525.8210632201 mm + 0*stock"
+    ],
+    [
+     "-20.0000000000 mm + 0*stock",
+     "-50.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "8.0000000000 mm + 0*stock",
+    "-0.0000000000 mm + 0*stock"
+   ],
+   "end": [
+    "0.0000000000 mm + 0*stock",
+    "8.0000000000 mm + 0*stock"
+   ],
+   "through": [
+    "2.3431457505 mm + 0*stock",
+    "2.3431457505 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "0.0000000000 mm + 0*stock",
+     "8.0000000000 mm + 0*stock"
+    ],
+    [
+     "-0.0000000000 mm + 0*stock",
+     "465.3952602374 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "-0.0000000000 mm + 0*stock",
+    "465.3952602374 mm + 0*stock"
+   ],
+   "end": [
+    "10.0705523608 mm + 0*stock",
+    "473.1226668477 mm + 0*stock"
+   ],
+   "through": [
+    "3.1299085679 mm + 0*stock",
+    "471.7420869597 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "10.0705523608 mm + 0*stock",
+     "473.1226668477 mm + 0*stock"
+    ],
+    [
+     "105.9773667325 mm + 0*stock",
+     "447.4245133882 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "105.9773667325 mm + 0*stock",
+    "447.4245133882 mm + 0*stock"
+   ],
+   "end": [
+    "111.4243553379 mm + 0*stock",
+    "442.4332679245 mm + 0*stock"
+   ],
+   "through": [
+    "109.3115360326 mm + 0*stock",
+    "445.5953254723 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "111.4243553379 mm + 0*stock",
+     "442.4332679245 mm + 0*stock"
+    ],
+    [
+     "197.6948327687 mm + 0*stock",
+     "205.4070792178 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "197.6948327687 mm + 0*stock",
+    "205.4070792178 mm + 0*stock"
+   ],
+   "end": [
+    "333.9502627827 mm + 0*stock",
+    "110.0000000000 mm + 0*stock"
+   ],
+   "through": [
+    "250.7816795118 mm + 0*stock",
+    "136.2229535781 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "333.9502627827 mm + 0*stock",
+     "110.0000000000 mm + 0*stock"
+    ],
+    [
+     "990.0000000000 mm + 0*stock",
+     "110.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "990.0000000000 mm + 0*stock",
+    "110.0000000000 mm + 0*stock"
+   ],
+   "end": [
+    "1050.0000000000 mm + 0*stock",
+    "170.0000000000 mm + 0*stock"
+   ],
+   "through": [
+    "1032.4264068712 mm + 0*stock",
+    "127.5735931288 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "1050.0000000000 mm + 0*stock",
+     "170.0000000000 mm + 0*stock"
+    ],
+    [
+     "1050.0000000000 mm + 0*stock",
+     "184.0486081847 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "1050.0000000000 mm + 0*stock",
+    "184.0486081847 mm + 0*stock"
+   ],
+   "end": [
+    "1060.0705523608 mm + 0*stock",
+    "191.7760147950 mm + 0*stock"
+   ],
+   "through": [
+    "1053.1299085679 mm + 0*stock",
+    "190.3954349070 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "1060.0705523608 mm + 0*stock",
+     "191.7760147950 mm + 0*stock"
+    ],
+    [
+     "1154.0705523608 mm + 0*stock",
+     "166.5887907065 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "1154.0705523608 mm + 0*stock",
+    "166.5887907065 mm + 0*stock"
+   ],
+   "end": [
+    "1160.0000000000 mm + 0*stock",
+    "158.8613840962 mm + 0*stock"
+   ],
+   "through": [
+    "1158.3468267223 mm + 0*stock",
+    "163.7314755282 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "1160.0000000000 mm + 0*stock",
+     "158.8613840962 mm + 0*stock"
+    ],
+    [
+     "1160.0000000000 mm + 0*stock",
+     "8.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "1160.0000000000 mm + 0*stock",
+    "8.0000000000 mm + 0*stock"
+   ],
+   "end": [
+    "1152.0000000000 mm + 0*stock",
+    "-0.0000000000 mm + 0*stock"
+   ],
+   "through": [
+    "1157.6568542495 mm + 0*stock",
+    "2.3431457505 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "1152.0000000000 mm + 0*stock",
+     "-0.0000000000 mm + 0*stock"
+    ],
+    [
+     "8.0000000000 mm + 0*stock",
+     "-0.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.solve",
+  "params": {}
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Frame3",
+   "body_name": "Frame3",
+   "operation": "new",
+   "distance": "stock"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": "XY",
+   "offset": "3*stock",
+   "name": "Frame4Outline"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "-20.0000000000 mm + 0*stock",
+     "-50.0000000000 mm + 0*stock"
+    ],
+    [
+     "1180.0000000000 mm + 0*stock",
+     "-50.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "1180.0000000000 mm + 0*stock",
+     "-50.0000000000 mm + 0*stock"
+    ],
+    [
+     "1180.0000000000 mm + 0*stock",
+     "215.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "1180.0000000000 mm + 0*stock",
+     "215.0000000000 mm + 0*stock"
+    ],
+    [
+     "1160.0000000000 mm + 0*stock",
+     "215.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "1160.0000000000 mm + 0*stock",
+     "215.0000000000 mm + 0*stock"
+    ],
+    [
+     "1000.0000000000 mm + 0*stock",
+     "257.8718707890 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "1000.0000000000 mm + 0*stock",
+     "257.8718707890 mm + 0*stock"
+    ],
+    [
+     "1000.0000000000 mm + 0*stock",
+     "170.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "1000.0000000000 mm + 0*stock",
+    "170.0000000000 mm + 0*stock"
+   ],
+   "end": [
+    "990.0000000000 mm + 0*stock",
+    "160.0000000000 mm + 0*stock"
+   ],
+   "through": [
+    "997.0710678119 mm + 0*stock",
+    "162.9289321881 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "990.0000000000 mm + 0*stock",
+     "160.0000000000 mm + 0*stock"
+    ],
+    [
+     "333.9502627827 mm + 0*stock",
+     "160.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "333.9502627827 mm + 0*stock",
+    "160.0000000000 mm + 0*stock"
+   ],
+   "end": [
+    "244.6794638080 mm + 0*stock",
+    "222.5080863841 mm + 0*stock"
+   ],
+   "through": [
+    "279.4605013293 mm + 0*stock",
+    "177.1805557925 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "244.6794638080 mm + 0*stock",
+     "222.5080863841 mm + 0*stock"
+    ],
+    [
+     "142.0000000000 mm + 0*stock",
+     "487.7722778949 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "142.0000000000 mm + 0*stock",
+     "487.7722778949 mm + 0*stock"
+    ],
+    [
+     "0.0000000000 mm + 0*stock",
+     "525.8210632201 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "0.0000000000 mm + 0*stock",
+     "525.8210632201 mm + 0*stock"
+    ],
+    [
+     "-20.0000000000 mm + 0*stock",
+     "525.8210632201 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "-20.0000000000 mm + 0*stock",
+     "525.8210632201 mm + 0*stock"
+    ],
+    [
+     "-20.0000000000 mm + 0*stock",
+     "-50.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "8.0000000000 mm + 0*stock",
+    "-0.0000000000 mm + 0*stock"
+   ],
+   "end": [
+    "0.0000000000 mm + 0*stock",
+    "8.0000000000 mm + 0*stock"
+   ],
+   "through": [
+    "2.3431457505 mm + 0*stock",
+    "2.3431457505 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "0.0000000000 mm + 0*stock",
+     "8.0000000000 mm + 0*stock"
+    ],
+    [
+     "-0.0000000000 mm + 0*stock",
+     "465.3952602374 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "-0.0000000000 mm + 0*stock",
+    "465.3952602374 mm + 0*stock"
+   ],
+   "end": [
+    "10.0705523608 mm + 0*stock",
+    "473.1226668477 mm + 0*stock"
+   ],
+   "through": [
+    "3.1299085679 mm + 0*stock",
+    "471.7420869597 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "10.0705523608 mm + 0*stock",
+     "473.1226668477 mm + 0*stock"
+    ],
+    [
+     "105.9773667325 mm + 0*stock",
+     "447.4245133882 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "105.9773667325 mm + 0*stock",
+    "447.4245133882 mm + 0*stock"
+   ],
+   "end": [
+    "111.4243553379 mm + 0*stock",
+    "442.4332679245 mm + 0*stock"
+   ],
+   "through": [
+    "109.3115360326 mm + 0*stock",
+    "445.5953254723 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "111.4243553379 mm + 0*stock",
+     "442.4332679245 mm + 0*stock"
+    ],
+    [
+     "197.6948327687 mm + 0*stock",
+     "205.4070792178 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "197.6948327687 mm + 0*stock",
+    "205.4070792178 mm + 0*stock"
+   ],
+   "end": [
+    "333.9502627827 mm + 0*stock",
+    "110.0000000000 mm + 0*stock"
+   ],
+   "through": [
+    "250.7816795118 mm + 0*stock",
+    "136.2229535781 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "333.9502627827 mm + 0*stock",
+     "110.0000000000 mm + 0*stock"
+    ],
+    [
+     "990.0000000000 mm + 0*stock",
+     "110.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "990.0000000000 mm + 0*stock",
+    "110.0000000000 mm + 0*stock"
+   ],
+   "end": [
+    "1050.0000000000 mm + 0*stock",
+    "170.0000000000 mm + 0*stock"
+   ],
+   "through": [
+    "1032.4264068712 mm + 0*stock",
+    "127.5735931288 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "1050.0000000000 mm + 0*stock",
+     "170.0000000000 mm + 0*stock"
+    ],
+    [
+     "1050.0000000000 mm + 0*stock",
+     "184.0486081847 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "1050.0000000000 mm + 0*stock",
+    "184.0486081847 mm + 0*stock"
+   ],
+   "end": [
+    "1060.0705523608 mm + 0*stock",
+    "191.7760147950 mm + 0*stock"
+   ],
+   "through": [
+    "1053.1299085679 mm + 0*stock",
+    "190.3954349070 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "1060.0705523608 mm + 0*stock",
+     "191.7760147950 mm + 0*stock"
+    ],
+    [
+     "1154.0705523608 mm + 0*stock",
+     "166.5887907065 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "1154.0705523608 mm + 0*stock",
+    "166.5887907065 mm + 0*stock"
+   ],
+   "end": [
+    "1160.0000000000 mm + 0*stock",
+    "158.8613840962 mm + 0*stock"
+   ],
+   "through": [
+    "1158.3468267223 mm + 0*stock",
+    "163.7314755282 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "1160.0000000000 mm + 0*stock",
+     "158.8613840962 mm + 0*stock"
+    ],
+    [
+     "1160.0000000000 mm + 0*stock",
+     "8.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.arc.three_point",
+  "params": {
+   "start": [
+    "1160.0000000000 mm + 0*stock",
+    "8.0000000000 mm + 0*stock"
+   ],
+   "end": [
+    "1152.0000000000 mm + 0*stock",
+    "-0.0000000000 mm + 0*stock"
+   ],
+   "through": [
+    "1157.6568542495 mm + 0*stock",
+    "2.3431457505 mm + 0*stock"
+   ]
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     "1152.0000000000 mm + 0*stock",
+     "-0.0000000000 mm + 0*stock"
+    ],
+    [
+     "8.0000000000 mm + 0*stock",
+     "-0.0000000000 mm + 0*stock"
+    ]
+   ],
+   "infer": false
+  }
+ },
+ {
+  "command": "sketch.solve",
+  "params": {}
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Frame4",
+   "body_name": "Frame4",
+   "operation": "new",
+   "distance": "stock"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Clearance1",
+   "base": [
+    50,
+    -25,
+    "-stock-1 mm"
+   ],
+   "height": "5*stock+2 mm",
+   "diameter": 7,
+   "operation": "cut",
+   "targets": [
+    "Backing",
+    "Frame1",
+    "Frame2",
+    "Frame3",
+    "Frame4"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Clearance2",
+   "base": [
+    315,
+    -25,
+    "-stock-1 mm"
+   ],
+   "height": "5*stock+2 mm",
+   "diameter": 7,
+   "operation": "cut",
+   "targets": [
+    "Backing",
+    "Frame1",
+    "Frame2",
+    "Frame3",
+    "Frame4"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Clearance3",
+   "base": [
+    580,
+    -25,
+    "-stock-1 mm"
+   ],
+   "height": "5*stock+2 mm",
+   "diameter": 7,
+   "operation": "cut",
+   "targets": [
+    "Backing",
+    "Frame1",
+    "Frame2",
+    "Frame3",
+    "Frame4"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Clearance4",
+   "base": [
+    845,
+    -25,
+    "-stock-1 mm"
+   ],
+   "height": "5*stock+2 mm",
+   "diameter": 7,
+   "operation": "cut",
+   "targets": [
+    "Backing",
+    "Frame1",
+    "Frame2",
+    "Frame3",
+    "Frame4"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Clearance5",
+   "base": [
+    1110,
+    -25,
+    "-stock-1 mm"
+   ],
+   "height": "5*stock+2 mm",
+   "diameter": 7,
+   "operation": "cut",
+   "targets": [
+    "Backing",
+    "Frame1",
+    "Frame2",
+    "Frame3",
+    "Frame4"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Clearance6",
+   "base": [
+    0,
+    -25,
+    "-stock-1 mm"
+   ],
+   "height": "5*stock+2 mm",
+   "diameter": 7,
+   "operation": "cut",
+   "targets": [
+    "Backing",
+    "Frame1",
+    "Frame2",
+    "Frame3",
+    "Frame4"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Clearance7",
+   "base": [
+    -10,
+    240,
+    "-stock-1 mm"
+   ],
+   "height": "5*stock+2 mm",
+   "diameter": 7,
+   "operation": "cut",
+   "targets": [
+    "Backing",
+    "Frame1",
+    "Frame2",
+    "Frame3",
+    "Frame4"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Clearance8",
+   "base": [
+    0,
+    497.8210632201023,
+    "-stock-1 mm"
+   ],
+   "height": "5*stock+2 mm",
+   "diameter": 7,
+   "operation": "cut",
+   "targets": [
+    "Backing",
+    "Frame1",
+    "Frame2",
+    "Frame3",
+    "Frame4"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Clearance9",
+   "base": [
+    1160,
+    -25,
+    "-stock-1 mm"
+   ],
+   "height": "5*stock+2 mm",
+   "diameter": 7,
+   "operation": "cut",
+   "targets": [
+    "Backing",
+    "Frame1",
+    "Frame2",
+    "Frame3",
+    "Frame4"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Clearance10",
+   "base": [
+    1160,
+    190,
+    "-stock-1 mm"
+   ],
+   "height": "5*stock+2 mm",
+   "diameter": 7,
+   "operation": "cut",
+   "targets": [
+    "Backing",
+    "Frame1",
+    "Frame2",
+    "Frame3",
+    "Frame4"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Clearance11",
+   "base": [
+    50,
+    487.42360359854615,
+    "-stock-1 mm"
+   ],
+   "height": "5*stock+2 mm",
+   "diameter": 7,
+   "operation": "cut",
+   "targets": [
+    "Backing",
+    "Frame1",
+    "Frame2",
+    "Frame3",
+    "Frame4"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Clearance12",
+   "base": [
+    185,
+    320,
+    "-stock-1 mm"
+   ],
+   "height": "5*stock+2 mm",
+   "diameter": 7,
+   "operation": "cut",
+   "targets": [
+    "Backing",
+    "Frame1",
+    "Frame2",
+    "Frame3",
+    "Frame4"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Clearance13",
+   "base": [
+    330,
+    135,
+    "-stock-1 mm"
+   ],
+   "height": "5*stock+2 mm",
+   "diameter": 7,
+   "operation": "cut",
+   "targets": [
+    "Backing",
+    "Frame1",
+    "Frame2",
+    "Frame3",
+    "Frame4"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Clearance14",
+   "base": [
+    620,
+    135,
+    "-stock-1 mm"
+   ],
+   "height": "5*stock+2 mm",
+   "diameter": 7,
+   "operation": "cut",
+   "targets": [
+    "Backing",
+    "Frame1",
+    "Frame2",
+    "Frame3",
+    "Frame4"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Clearance15",
+   "base": [
+    900,
+    135,
+    "-stock-1 mm"
+   ],
+   "height": "5*stock+2 mm",
+   "diameter": 7,
+   "operation": "cut",
+   "targets": [
+    "Backing",
+    "Frame1",
+    "Frame2",
+    "Frame3",
+    "Frame4"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Clearance16",
+   "base": [
+    1110,
+    203.39745962155612,
+    "-stock-1 mm"
+   ],
+   "height": "5*stock+2 mm",
+   "diameter": 7,
+   "operation": "cut",
+   "targets": [
+    "Backing",
+    "Frame1",
+    "Frame2",
+    "Frame3",
+    "Frame4"
+   ]
+  }
+ },
+ {
+  "command": "inspect.interference",
+  "params": {}
+ },
+ {
+  "command": "inspect.measure",
+  "params": {}
+ }
+]
