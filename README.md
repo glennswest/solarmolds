@@ -1,6 +1,14 @@
 # Stackable PV form · Rev B · 48 × 48 in CNC
 
-One closed frame per layer. The backing has the identical outside contour and 16 bolt holes, with no cavity cut. All dimensions are millimetres. See solar-mold.pdf for dimensions and assembly. The earlier separate rail files are superseded.
+Cast a concrete support for a 15° solar panel using five CNC-cut plywood frames. Each layer is one continuous piece. The solid backing follows the same outside contour and shares all 16 bolt holes.
+
+| Plywood mold | Solar panel on two cast bases |
+| --- | --- |
+| ![Stacked plywood frames bolted to a matching backing, with the casting cavity facing up](docs/photos/plywood-mold.png) | ![Side view of a solar panel spanning the high and low pads of two concrete supports](docs/photos/solar-bases.png) |
+
+Both images are AI-generated concept renders. The prototype has yet to be cast or tested. The panel view illustrates the intended tilt and omits anchorage details.
+
+See the [dimensioned drawings and assembly guide](solar-mold.pdf) for the cutting profiles and bolt positions. All dimensions are in millimetres.
 
 ## Budget plywood build
 
