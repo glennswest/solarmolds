@@ -1,10 +1,33 @@
 # Stackable CNC molds for 15° solar panel supports
 
+![Rev D concept showing the solar panel in position on the finished concrete base](rev-d/views/actual.jpg)
+
+*Rev D concept render with the panel in its 15° position. Panel attachments and ground anchors are outside this fit study.*
+
 Cut reusable, one-piece plywood frames on a **48 × 48 inch CNC**. Stack them on a solid backing to set the thickness of each concrete casting. The latest design, **Rev D**, uses three supports and four crossmembers with a through-bolt at each beam end.
 
 **[Download Rev D](solar-mold-rev-d.zip)** · [Four-page drawing set](rev-d/guide.pdf) · [Cut list and assembly guide](rev-d/README.md) · [3D assembly](rev-d/cast-layout.step)
 
 > **Unloaded fit prototype.** The eight bolts connect the concrete pieces to each other. The design does not provide ground anchors or panel attachments. Reinforcement, structural capacity and wind resistance remain unverified. There is no tornado rating.
+
+## Eight panels in one row
+
+![Eight landscape panels on separate Rev D bases, viewed from the front](rev-d/views/row-actual.jpg)
+
+Eight 550 W panels total **4.4 kW** of nameplate capacity. This example uses 2,278 mm panels and seven illustrative 20 mm gaps, for an overall length of **18.36 m (60.25 ft)**. Check actual module dimensions and spacing requirements before laying out a row.
+
+![Same eight bases with the panels hidden, showing two narrow supports at every panel boundary and two rows of teal beams](rev-d/views/row-assembled.jpg)
+
+Look for the **seven pairs of narrow gray supports**. Each panel has its own base. The teal beams stop at the ends of each base, leaving adjacent bases independent.
+
+| Rev D components | One panel | Eight panels |
+| --- | ---: | ---: |
+| Narrow outer supports | 2 | 16 |
+| Wide center supports | 1 | 8 |
+| Concrete crossmembers | 4 | 32 |
+| Through-bolts | 8 | 64 |
+
+Sharing a support at each panel boundary would reduce the count from 24 to 17 supports while retaining one center per panel. That would require new support and beam geometry. The current cut files only cover independent bases.
 
 ## How the seven concrete pieces fit together
 
@@ -57,9 +80,7 @@ Each bolt goes **up** through a lower washer, the support and one beam. A second
 
 ### 4. See where the panel sits
 
-| Panel lifted to show the supports | Panel in the intended 15° position |
-| --- | --- |
-| ![Reference solar panel suspended over the high and low ends of three supports](rev-d/views/panel.jpg) | ![Concrete base with the reference panel spanning the raised ends of the supports](rev-d/views/actual.jpg) |
+![Panel lifted to show the high and low bearing surfaces on each support](rev-d/views/panel.jpg)
 
 The panel rests on the **high and low ends of the gray supports**. The beams sit lower, in the open space beneath the panel. Panel fasteners and ground anchors are outside this prototype.
 

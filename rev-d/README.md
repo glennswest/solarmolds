@@ -1,10 +1,33 @@
 # Rev D · Keyed and bolted fit prototype
 
+![Rev D concept showing the solar panel in position on the finished concrete base](views/actual.jpg)
+
+*Rev D concept render with the panel in its 15° position. Panel attachments and ground anchors are outside this fit study.*
+
 [Drawing set](guide.pdf) · [Assembly STEP](cast-layout.step) · [Outer support mold](support.step) · [Wide center mold](center.step) · [Beam mold](crossmember.step)
 
 ![Section showing two beam ends held independently to one wide center support](center-joint.png)
 
 **For unloaded fit trials only.** The through-bolts connect the pieces to each other. They do not anchor the assembly to the ground. No structural capacity, reinforcement, concrete strength, panel clamps, foundation, wind resistance or tornado performance has been established. The geometry leaves only 58 mm of concrete vertically between the seat and the underside relief. Have the joint, reinforcement, handling, mounting and site loads engineered before any load-bearing use. Hardware sizes below describe clearance models only.
+
+## Eight panels in one row
+
+![Eight landscape panels on separate Rev D bases, viewed from the front](views/row-actual.jpg)
+
+Eight 550 W panels total **4.4 kW** of nameplate capacity. This example uses 2,278 mm panels and seven illustrative 20 mm gaps, for an overall length of **18.36 m (60.25 ft)**. Check actual module dimensions and spacing requirements before laying out a row.
+
+![Same eight bases with the panels hidden, showing two narrow supports at every panel boundary and two rows of teal beams](views/row-assembled.jpg)
+
+Look for the **seven pairs of narrow gray supports**. Each panel has its own base. The teal beams stop at the ends of each base, leaving adjacent bases independent.
+
+| Rev D components | One panel | Eight panels |
+| --- | ---: | ---: |
+| Narrow outer supports | 2 | 16 |
+| Wide center supports | 1 | 8 |
+| Concrete crossmembers | 4 | 32 |
+| Through-bolts | 8 | 64 |
+
+Sharing a support at each panel boundary would reduce the count from 24 to 17 supports while retaining one center per panel. That would require new support and beam geometry. The current cut files only cover independent bases.
 
 ## How the seven concrete pieces fit together
 
@@ -57,9 +80,7 @@ Each bolt goes **up** through a lower washer, the support and one beam. A second
 
 ### 4. See where the panel sits
 
-| Panel lifted to show the supports | Panel in the intended 15° position |
-| --- | --- |
-| ![Reference solar panel suspended over the high and low ends of three supports](views/panel.jpg) | ![Concrete base with the reference panel spanning the raised ends of the supports](views/actual.jpg) |
+![Panel lifted to show the high and low bearing surfaces on each support](views/panel.jpg)
 
 The panel rests on the **high and low ends of the gray supports**. The beams sit lower, in the open space beneath the panel. Panel fasteners and ground anchors are outside this prototype.
 
