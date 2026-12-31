@@ -6,6 +6,63 @@
 
 **For unloaded fit trials only.** The through-bolts connect the pieces to each other. They do not anchor the assembly to the ground. No structural capacity, reinforcement, concrete strength, panel clamps, foundation, wind resistance or tornado performance has been established. The geometry leaves only 58 mm of concrete vertically between the seat and the underside relief. Have the joint, reinforcement, handling, mounting and site loads engineered before any load-bearing use. Hardware sizes below describe clearance models only.
 
+## How the seven concrete pieces fit together
+
+![Rev D with three gray supports running front to back and four teal beams running across them](views/assembled.jpg)
+
+**Three gray supports carry the panel. Four teal beams connect the supports.** Follow the front row from left to right. One beam ends at the wide middle support and a second beam starts there. The back row works the same way. Each beam has a bolt at both ends, for eight bolts in total.
+
+These are renders of the Rev D CAD models. Teal highlights concrete beams. Orange highlights removable rods or bolt heads. The panel is a size reference. The hardware shapes are simplified.
+
+### 1. Stack the plywood and form the holes
+
+| Five frames above a solid backing | Removable rods across the cavity |
+| --- | --- |
+| ![Exploded stack of five one-piece plywood frames and the solid bottom board](views/stack.jpg) | ![Two orange rods passing through opposite walls of the plywood mold](views/cores.jpg) |
+
+The support is **cast on its side**. The plywood stays in the shop. The two orange rods temporarily occupy the spaces where the bolts will go. The smaller holes around the rim are for the fasteners that hold the plywood together.
+
+| The filled mold | The same casting separated from its mold |
+| --- | --- |
+| ![Concrete flush with the rim of the plywood support mold](views/filled.jpg) | ![Exploded view showing how the two plywood tabs shape recesses in the concrete](views/lift.jpg) |
+
+The separated view shows how the shapes match. For stripping, withdraw the rods and remove the plywood layers individually. Turn the casting a quarter turn onto its long flat edge. The holes now run vertically through the two seats.
+
+### 2. Match each mold to its finished part
+
+| Plywood mold lying flat | Concrete part in its working orientation |
+| --- | --- |
+| ![Shallow support mold with two tabs along its inner rim](views/support.jpg) | ![Narrow outer support standing upright with two recessed seats](views/upright.jpg) |
+| **Outer support** · Stack 5 frames. | Cast **2**. Each seat takes one beam end. |
+| ![Deep support mold with the same outline and extra layers](views/wideform.jpg) | ![Wide center support with two holes in each seat](views/wide.jpg) |
+| **Center support** · Stack all 13 frames. | Cast **1**. Each seat takes two beam ends. |
+| ![Long plywood beam mold with steps near both ends](views/cross.jpg) | ![Concrete crossmember with a stepped underside and a hole near each end](views/beam.jpg) |
+| **Crossmember** · Stack 4 beam frames. | Cast **4**. The stepped ends rest on the seats. |
+
+The two support molds above are different heights of the **same stack**. Cast the wide center first, then reuse five frames for the two outer supports.
+
+### 3. See where the beams land
+
+| Beams above the seats | Two ends sharing the center seat |
+| --- | --- |
+| ![Four beams aligned above two rows of seats on three supports](views/place.jpg) | ![Close view of two separate bolts and the narrow gap between the beam ends](views/joint.jpg) |
+
+The beams stop **8 mm apart**. Each end bolts to the support underneath it. No bolt runs horizontally from one beam into the next.
+
+| Exploded detail through the center seat | Looking up from underneath |
+| --- | --- |
+| ![Two orange bolts below a cutaway of the gray seat, with separate washers and nuts above the teal beams](views/bolts.jpg) | ![Two bolt heads and washers recessed into the underside of the center support](views/bottom.jpg) |
+
+Each bolt goes **up** through a lower washer, the support and one beam. A second washer and nut go on top. The underside recess keeps the bolt head above the ground plane. Leave access below the support for assembly.
+
+### 4. See where the panel sits
+
+| Panel lifted to show the supports | Panel in the intended 15° position |
+| --- | --- |
+| ![Reference solar panel suspended over the high and low ends of three supports](views/panel.jpg) | ![Concrete base with the reference panel spanning the raised ends of the supports](views/actual.jpg) |
+
+The panel rests on the **high and low ends of the gray supports**. The beams sit lower, in the open space beneath the panel. Panel fasteners and ground anchors are outside this prototype.
+
 ## What changed
 
 - Each crossmember rests in a 100 mm wide, 32 mm deep seat. The beam has a dropped middle with shoulders just inside the supports. The seat locates the member across its width. The shoulders limit lengthwise travel after clearance is taken up. The bolt captures the end vertically.
