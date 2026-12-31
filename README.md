@@ -1,5 +1,46 @@
 # Stackable CNC molds for 15° solar panel supports
 
+## Eight panels on nine supports · concept only
+
+![Eight landscape panels in a continuous row on nine concrete supports](rev-d/views/corners-actual.jpg)
+
+Each pair of neighbors shares **one wide support** where their frames meet. Seven shared supports plus two narrow end supports give nine total. Each panel would bear at four corners. This version omits the midpoint supports and crossmembers.
+
+![Two panels lifted above their three supports with the shared center support in gold](rev-d/views/corners-panel.jpg)
+
+The gold support carries the two adjacent panel ends. With all eight panels lifted away, the seven shared positions are easy to count.
+
+![Seven gold interior supports between two gray end supports](rev-d/views/corners-assembled.jpg)
+
+**Check the exact module before using this layout.** Eight 550 W modules total 4.4 kW. With 2,278 mm modules, the pictured row is 18.224 m before allowing for the seven required frame clearances. The frames touch in the render only. Four mounting points can be inset along the frame. Corner mounting needs specific approval for the module, attachment method and loads. For example, the [LONGi V14 manual, section 5](https://static.longi.com/Installation_Manual_for_LON_Gi_Solar_PV_Modules_V14_EN_4383c90006.pdf) specifies at least 10 mm between frames and lists mounting options by model.
+
+The nine-support view is a layout study. It has no ties between supports, and its stability, anchorage and panel attachment are unresolved. The Rev D files below model a different, bolted assembly.
+
+<details>
+<summary>Compare eight-panel layouts with crossmembers</summary>
+
+| Layout | Supports | Beam pieces |
+| --- | ---: | ---: |
+| Eight separate Rev D bases | 24 | 32 |
+| Shared seams with midpoint supports | 17 | 32 |
+| Shared corners only | 9 | 0 |
+
+**Shared seams with midpoints.** The seven gold supports replace seven pairs of narrow supports. The eight gray midpoint supports remain. This concept requires different beam lengths from the Rev D files.
+
+![Eight panel row sharing one wide support at each seam](rev-d/views/shared-actual.jpg)
+![Two lifted panels above five supports including a shared seam](rev-d/views/shared-panel.jpg)
+![Teal beams connecting seventeen supports including seven highlighted seams](rev-d/views/shared-assembled.jpg)
+
+**Independent Rev D bases.** These show the current molds repeated eight times with illustrative 20 mm gaps. Look for the seven pairs of narrow supports.
+
+![Eight separate panel bases](rev-d/views/row-actual.jpg)
+![Seven pairs of narrow supports visible between adjacent Rev D bases](rev-d/views/row-assembled.jpg)
+
+</details>
+
+
+## Rev D · Current CNC files for one panel
+
 ![Rev D concept showing the solar panel in position on the finished concrete base](rev-d/views/actual.jpg)
 
 *Rev D concept render with the panel in its 15° position. Panel attachments and ground anchors are outside this fit study.*
@@ -9,25 +50,6 @@ Cut reusable, one-piece plywood frames on a **48 × 48 inch CNC**. Stack them on
 **[Download Rev D](solar-mold-rev-d.zip)** · [Four-page drawing set](rev-d/guide.pdf) · [Cut list and assembly guide](rev-d/README.md) · [3D assembly](rev-d/cast-layout.step)
 
 > **Unloaded fit prototype.** The eight bolts connect the concrete pieces to each other. The design does not provide ground anchors or panel attachments. Reinforcement, structural capacity and wind resistance remain unverified. There is no tornado rating.
-
-## Eight panels in one row
-
-![Eight landscape panels on separate Rev D bases, viewed from the front](rev-d/views/row-actual.jpg)
-
-Eight 550 W panels total **4.4 kW** of nameplate capacity. This example uses 2,278 mm panels and seven illustrative 20 mm gaps, for an overall length of **18.36 m (60.25 ft)**. Check actual module dimensions and spacing requirements before laying out a row.
-
-![Same eight bases with the panels hidden, showing two narrow supports at every panel boundary and two rows of teal beams](rev-d/views/row-assembled.jpg)
-
-Look for the **seven pairs of narrow gray supports**. Each panel has its own base. The teal beams stop at the ends of each base, leaving adjacent bases independent.
-
-| Rev D components | One panel | Eight panels |
-| --- | ---: | ---: |
-| Narrow outer supports | 2 | 16 |
-| Wide center supports | 1 | 8 |
-| Concrete crossmembers | 4 | 32 |
-| Through-bolts | 8 | 64 |
-
-Sharing a support at each panel boundary would reduce the count from 24 to 17 supports while retaining one center per panel. That would require new support and beam geometry. The current cut files only cover independent bases.
 
 ## How the seven concrete pieces fit together
 
