@@ -1,4 +1,25 @@
-# Stackable PV form · Rev B · 48 × 48 in CNC
+# Stackable solar molds for a 48 × 48 inch CNC
+
+## Rev C · Concrete crossmembers and matching 15° supports
+
+Two plywood molds make all seven pieces in the [dry-fit layout](rev-c/cast-layout.step). Cast three supports and four identical crossmembers. The two tabs inside each support frame form seats for the crossmembers. Both molds fit on two 4 × 8 ft sheets of plywood cut into four half sheets.
+
+| Support mold with two seat tabs | Straight crossmember mold |
+| --- | --- |
+| ![Continuous contoured plywood frame with two tabs protruding into the cavity](docs/photos/seated-support.png) | ![Long narrow plywood form with a single rectangular casting cavity](docs/photos/crossmember.png) |
+| Five frames on a solid backing | Four frames on a solid backing |
+
+These are original AI-generated concept renders. Use the drawings for dimensions and hole positions.
+
+**[Download Rev C](solar-mold-rev-c.zip)** · [Three-page drawing set](rev-c/guide.pdf) · [Cut list and assembly](rev-c/README.md) · [Support STEP](rev-c/support.step) · [Crossmember STEP](rev-c/crossmember.step)
+
+Run [A](rev-c/A-support-pair.dxf) twice, [B](rev-c/B-support-base.dxf) once and [C](rev-c/C-crossmember.dxf) once. The default 1049 mm spacing assumes a 2278 × 1133 mm landscape panel. The [generator](rev-c/design.py) adjusts stock thickness and spacing.
+
+**Fit prototype only.** The open seats allow lift-out. The design has no ground anchors, panel fasteners or verified wind resistance. Check actual panel clamp zones and obtain a structural design before installation.
+
+## Rev B · Original support without crossmember seats
+
+The files at the repository root and [original download](solar-mold.zip) are for Rev B. Keep its plain frames separate from Rev C.
 
 Cast a concrete support for a 15° solar panel using five CNC-cut plywood frames. Each layer is one continuous piece. The solid backing follows the same outside contour and shares all 16 bolt holes.
 
@@ -10,7 +31,7 @@ Both images are AI-generated concept renders. The prototype has yet to be cast o
 
 See the [dimensioned drawings and assembly guide](solar-mold.pdf) for the cutting profiles and bolt positions. All dimensions are in millimetres.
 
-## Budget plywood build
+### Budget plywood build
 
 Buy two flat 48 × 96 in sheets of 23/32 in plywood with sound edges. Crosscut across the long axis allowing for saw kerf. Use three half sheets, leaving the fourth for spares. If buying half sheets compare the price for three. Inspect for voids at the narrow 20 mm ends and seal all exposed wood. Actual stock thickness governs pour depth.
 
@@ -23,7 +44,7 @@ Five frames at 18.25625 give 91.28 mm and about 17.99 L. True 19.05 mm stock giv
 
 The optional one-inch CAD assembly uses four frames and a backing all at 25.4 mm. For this version run A twice and backing-mm.dxf once on a separate offcut. Four frames produce 101.6 mm and about 20.02 L. The backing can be a different thickness if supported flat. With MDF, completely seal faces, edges, holes and countersinks before exposure to water. Reject swollen or distorted parts. Trial the release before planning repeat use.
 
-## CAM and assembly
+### CAM and assembly
 
 1. DXFs use lower left stock zero, 1:1 mm. Use blanks at least 1217 × 1205 for jobs A and B, or 1217 × 605 for a single part file. Keep the uncut 48 in width along X. Part envelope 1200 × 575.82. The blank dimensions assume flush hold-down and no added lead-in allowance.
 2. For a 6.35 mm cutter the tool center spans X 5.825 to 1212.175 and Y 16.825 to 1198.996 on paired jobs. Confirm actual machine limits, clearances, spoilboard and hold-down. Do not add outward leads at the narrow margins. Simulate the toolpaths, including any lead moves. Set feeds, stepdown and cut depth for your tooling and measured sheet.
@@ -31,7 +52,7 @@ The optional one-inch CAD assembly uses four frames and a backing all at 25.4 mm
 4. Dry stack without glue. Align the cavity edges carefully using a straightedge. Use 16 M6 bolts with washers and nuts below. Choose length from the actual full stack plus hardware and thread allowance. Support the backing continuously with recesses for nuts. Seal seams and use a compatible form release. Trial-fill to check movement and leaks before screeding level.
 5. Once the concrete has sufficient stripping strength, support it, remove fasteners and lift one frame straight off at a time. There is no draft. Seepage between layers or misalignment can lock the casting in place. Avoid levering on the pads.
 
-## Design limits and reproduction
+### Design limits and reproduction
 
 The supplied photos and 15° angle guided this prototype. The original dimensions could not be confirmed. Verify the 1160 length and the pad spacing with the actual panel. The pads have no anchor features. No physical casting, load rating, reinforcement or anchorage design has been verified.
 
