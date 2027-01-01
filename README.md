@@ -1,5 +1,23 @@
 # Stackable CNC molds for 15° solar panel supports
 
+![Rev E panel concept with an unbroken outside brace and flush crossmembers](rev-e/views/actual.jpg)
+
+## Rev E · Flush crossmembers and hidden fasteners
+
+The outer brace now has a **continuous face and flat bottom**. Each beam stops behind the outside wall. The bolts go in from above and sit under removable concrete-colored covers. The CAD renders show the small seams that remain.
+
+**[Download Rev E](solar-mold-rev-e.zip)** · [Section drawings](rev-e/guide.pdf) · [Molds and casting sequence](rev-e/README.md) · [Assembly STEP](rev-e/cast-layout.step)
+
+![The frame without a panel, showing four beams flush with three supports](rev-e/views/side.jpg)
+
+| Closed end of the outer support | Center joint with the covers in place |
+| --- | --- |
+| ![Smooth outer wall conceals the end of a beam](rev-e/views/end.jpg) | ![Flush beam ends with two faint cover outlines](rev-e/views/joint.jpg) |
+
+A temporary screw holds each threaded insert against the plywood during casting. Remove the screw before stripping the mold. The insert stays in the concrete. [See the molds, stepped formers and exposed bolt recesses](rev-e/README.md#the-temporary-screw-comes-out).
+
+**Appearance prototype only.** The inserts and covers are placeholders. Ground anchorage, reinforcement, panel attachments, wind resistance and structural capacity remain unverified. Rev E uses four sheets of plywood on a 48 × 48 inch router. Use only the files in [rev-e](rev-e/) for this version.
+
 ## Eight panels on nine supports · concept only
 
 ![Eight landscape panels in a continuous row on nine concrete supports](rev-d/views/corners-actual.jpg)
@@ -14,7 +32,7 @@ The gold support carries the two adjacent panel ends. With all eight panels lift
 
 **Check the exact module before using this layout.** Eight 550 W modules total 4.4 kW. With 2,278 mm modules, the pictured row is 18.224 m before allowing for the seven required frame clearances. The frames touch in the render only. Four mounting points can be inset along the frame. Corner mounting needs specific approval for the module, attachment method and loads. For example, the [LONGi V14 manual, section 5](https://static.longi.com/Installation_Manual_for_LON_Gi_Solar_PV_Modules_V14_EN_4383c90006.pdf) specifies at least 10 mm between frames and lists mounting options by model.
 
-The nine-support view is a layout study. It has no ties between supports, and its stability, anchorage and panel attachment are unresolved. The Rev D files below model a different, bolted assembly.
+The nine-support view is a layout study. It has no ties between supports, and its stability, anchorage and panel attachment are unresolved. The Rev D and E files model separate, single-panel assemblies.
 
 <details>
 <summary>Compare eight-panel layouts with crossmembers</summary>
@@ -39,13 +57,13 @@ The nine-support view is a layout study. It has no ties between supports, and it
 </details>
 
 
-## Rev D · Current CNC files for one panel
+## Rev D · Earlier through-bolt design
 
 ![Rev D concept showing the solar panel in position on the finished concrete base](rev-d/views/actual.jpg)
 
 *Rev D concept render with the panel in its 15° position. Panel attachments and ground anchors are outside this fit study.*
 
-Cut reusable, one-piece plywood frames on a **48 × 48 inch CNC**. Stack them on a solid backing to set the thickness of each concrete casting. The latest design, **Rev D**, uses three supports and four crossmembers with a through-bolt at each beam end.
+Cut reusable, one-piece plywood frames on a **48 × 48 inch CNC**. Stack them on a solid backing to set the thickness of each concrete casting. **Rev D** uses three supports and four crossmembers with a through-bolt at each beam end.
 
 **[Download Rev D](solar-mold-rev-d.zip)** · [Four-page drawing set](rev-d/guide.pdf) · [Cut list and assembly guide](rev-d/README.md) · [3D assembly](rev-d/cast-layout.step)
 
